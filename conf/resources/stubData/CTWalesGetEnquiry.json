@@ -10,7 +10,7 @@
       "name": "LOCAL_TAXATION_DOMAIN_JOB",
       "label": "Enquiry About Altering A Local Taxation List",
       "description": "Job for making enquiries about alterations to local taxation lists.",
-      "origination": "20261127T110521Z",
+      "origination": "20261201T113322Z",
       "termination": null,
       "category": {
         "code": "LTX-DOM-JOB",
@@ -47,7 +47,7 @@
             "assuring": {},
             "signing": {
               "inputs": {
-                "hash": "ts39gyOwNDOmptZI9ck+lDBaU9rNciZrbRE1qROC1dY=",
+                "hash": "VdKSMxHWavfkoEwpMOvNV/MOpQnKIncJHZoNxbyqm7k=",
                 "signature": null
               }
             },
@@ -98,9 +98,9 @@
             "data": {
               "foreign_ids": [
                 {
-                  "system": "LG_SYS",
-                  "location": "https://services.geoplace.co.uk/",
-                  "value": "273996000100"
+                  "system": "HMRC-VO_VOS-CTX",
+                  "location": "hmrc/vos/ctx/properties",
+                  "value": "9ffbc889-0374-3e96-1ef9-5a0b38857bb8"
                 }
               ],
               "foreign_names": [
@@ -190,7 +190,7 @@
                     "administration": {
                       "compilation_date": "20261111T113824Z",
                       "valuation_date": "20261111T113824Z",
-                      "total_of_all_valuations": "1051"
+                      "total_of_all_valuations": null
                     }
                   },
                   "protodata": [
@@ -316,8 +316,8 @@
                         },
                         "administration": {
                           "alteration_date": "20261120T200759Z",
-                          "alteration_seq_no": "1",
-                          "entry_seq_no": "1",
+                          "alteration_seq_no": null,
+                          "entry_seq_no": null,
                           "judicially_ordered_by": "V",
                           "transitionally_certified": "Not Transitionally"
                         },
@@ -692,9 +692,9 @@
             "data": {
               "foreign_ids": [
                 {
-                  "system": "LG_SYS",
-                  "location": "https://services.geoplace.co.uk/",
-                  "value": "273996000100"
+                  "system": "HMRC-VO_VOS-CTX",
+                  "location": "hmrc/vos/ctx/properties",
+                  "value": "9ffbc889-0374-3e96-1ef9-5a0b38857bb8"
                 }
               ],
               "foreign_names": [
@@ -784,7 +784,7 @@
                     "administration": {
                       "compilation_date": "20261111T113824Z",
                       "valuation_date": "20261111T113824Z",
-                      "total_of_all_valuations": "1051"
+                      "total_of_all_valuations": null
                     }
                   },
                   "protodata": [
@@ -910,8 +910,8 @@
                         },
                         "administration": {
                           "alteration_date": "20261120T200759Z",
-                          "alteration_seq_no": "1",
-                          "entry_seq_no": "1",
+                          "alteration_seq_no": null,
+                          "entry_seq_no": null,
                           "judicially_ordered_by": "V",
                           "transitionally_certified": "Not Transitionally"
                         },
