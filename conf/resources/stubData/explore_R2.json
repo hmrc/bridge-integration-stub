@@ -1,0 +1,400 @@
+{
+  "_id": "/bridge-integration-stub/explore/B60A1694-88DD-4B88-B4C1-8A871D37DB4F?listType=CVW",
+  "method": "GET",
+  "status": 200,
+  "response": {
+    "results": {
+      "records": [
+        {
+          "property": {
+            "id": {
+              "value": "5230974F-2038-412B-A981-CA3335A80D8C"
+            },
+            "collection_authority_ref": null,
+            "address": {
+              "full": "1, Apartment 125 Block B, Manchester, M1 1AD",
+              "first_line": "1",
+              "postcode": "M1 1AD",
+              "known_as": null
+            },
+            "workflow": {
+              "improvement_ind": "N"
+            },
+            "lists": [
+              {
+                "id": {
+                  "value": "1234567895657"
+                },
+                "class": {
+                  "code": "CVE",
+                  "meaning": "Council tax valuation list for a billing authority in England"
+                },
+                "country": {
+                  "code": "W92000005",
+                  "label": "England"
+                },
+                "collection_authority": {
+                  "code": "W07000064",
+                  "label": "Manchester",
+                  "pointer": "www.manchester.com/"
+                },
+                "inforcement_period": {
+                  "commencement_date": "20050401",
+                  "expiration_date": null
+                },
+                "administration": {
+                  "compilation_date": "20260929T163335Z",
+                  "valuation_date": "20260929T163335Z",
+                  "total_of_all_valuations": "1001"
+                },
+                "list_entries": [
+                  {
+                    "id": {
+                      "value": "EEC43F4B-E43E-4C6D-ABD3-F6DDC0F331B3"
+                    },
+                    "designated_person": {
+                      "name": null,
+                      "address": null,
+                      "company_number": null
+                    },
+                    "use": {
+                      "description": "General Commercial Use",
+                      "composite_ind": "N",
+                      "part_exempt_ind": "N"
+                    },
+                    "valuation": {
+                      "value": "D",
+                      "method": {
+                        "code": "W07000064",
+                        "label": "Test valuation method"
+                      },
+                      "previous": null,
+                      "valuation_survey": {
+                        "survey": {
+                          "framework": {
+                            "code": "FRM_SVY_WAL_CTX_DWL_20280401_V0",
+                            "label": "Council Tax Dwellings Wales Precis 01-04-2028 v0"
+                          },
+                          "plot": {
+                            "size": null
+                          },
+                          "design": {
+                            "group": {
+                              "code": "03",
+                              "label": "Small basic dwellings, built before 1919"
+                            },
+                            "type": {
+                              "code": "HT",
+                              "label": "Mid-terrace house"
+                            }
+                          },
+                          "construction": {
+                            "age": {
+                              "code": "A",
+                              "label": "Pre-1900"
+                            },
+                            "modernised": "N",
+                            "lowest_floor_level": "0:00",
+                            "number_of_floor_levels": 2,
+                            "area": 83.5
+                          },
+                          "accomodation": {
+                            "total_number_of_rooms": 5,
+                            "number_of_bedrooms": 3,
+                            "number_of_bathrooms": 2,
+                            "conservatory": {
+                              "type": {
+                                "code": "N",
+                                "label": "No Conservatory Exists"
+                              },
+                              "area": null
+                            }
+                          },
+                          "facilities": {
+                            "central_heating": {
+                              "code": "N",
+                              "label": "None"
+                            }
+                          },
+                          "features": {
+                            "value_significant": [
+                              {
+                                "code": "HO",
+                                "label": "Penthouse"
+                              }
+                            ]
+                          },
+                          "outside": {
+                            "outbuildings": {
+                              "code": "X",
+                              "label": "Existence of outbuildings not known"
+                            },
+                            "parking": {
+                              "code": "SP",
+                              "label": "Street or Communal parking only"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "period": {
+                      "effective_from_date": "20050401T000000Z",
+                      "effective_to_date": null
+                    },
+                    "administration": {
+                      "alteration_date": "20260929T163335Z",
+                      "alteration_seq_no": "1",
+                      "entry_seq_no": "1",
+                      "judicially_ordered_by": null,
+                      "transitionally_certified": "Not Transitionally"
+                    },
+                    "workflow": {
+                      "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
+                    }
+                  },
+                  {
+                    "id": {
+                      "value": "EEC43F4B-E43E-4C6D-ABD3-F6DDC0F331B6"
+                    },
+                    "designated_person": {
+                      "name": null,
+                      "address": null,
+                      "company_number": null
+                    },
+                    "use": {
+                      "description": "General Commercial Use",
+                      "composite_ind": "N",
+                      "part_exempt_ind": "N"
+                    },
+                    "valuation": {
+                      "value": "E",
+                      "method": {
+                        "code": "W07000064",
+                        "label": "Test valuation method"
+                      },
+                      "previous": null,
+                      "valuation_survey": {
+                        "survey": {
+                          "framework": {
+                            "code": "FRM_SVY_WAL_CTX_DWL_20280401_V0",
+                            "label": "Council Tax Dwellings Wales Precis 01-04-2028 v0"
+                          },
+                          "plot": {
+                            "size": null
+                          },
+                          "design": {
+                            "group": {
+                              "code": "03",
+                              "label": "Small basic dwellings, built before 1919"
+                            },
+                            "type": {
+                              "code": "HT",
+                              "label": "Mid-terrace house"
+                            }
+                          },
+                          "construction": {
+                            "age": {
+                              "code": "A",
+                              "label": "Pre-1900"
+                            },
+                            "modernised": "N",
+                            "lowest_floor_level": "0:00",
+                            "number_of_floor_levels": 2,
+                            "area": 83.5
+                          },
+                          "accomodation": {
+                            "total_number_of_rooms": 5,
+                            "number_of_bedrooms": 3,
+                            "number_of_bathrooms": 2,
+                            "conservatory": {
+                              "type": {
+                                "code": "N",
+                                "label": "No Conservatory Exists"
+                              },
+                              "area": null
+                            }
+                          },
+                          "facilities": {
+                            "central_heating": {
+                              "code": "N",
+                              "label": "None"
+                            }
+                          },
+                          "features": {
+                            "value_significant": [
+                              {
+                                "code": "HO",
+                                "label": "Penthouse"
+                              }
+                            ]
+                          },
+                          "outside": {
+                            "outbuildings": {
+                              "code": "X",
+                              "label": "Existence of outbuildings not known"
+                            },
+                            "parking": {
+                              "code": "SP",
+                              "label": "Street or Communal parking only"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "period": {
+                      "effective_from_date": "20050401T000000Z",
+                      "effective_to_date": "20200101T000000Z"
+                    },
+                    "administration": {
+                      "alteration_date": "20260929T163335Z",
+                      "alteration_seq_no": "1",
+                      "entry_seq_no": "1",
+                      "judicially_ordered_by": null,
+                      "transitionally_certified": "Not Transitionally"
+                    },
+                    "workflow": {
+                      "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": {
+                  "value": "1234567895658"
+                },
+                "class": {
+                  "code": "CSE",
+                  "meaning": "Council tax surcharge list for a billing authority in England"
+                },
+                "country": {
+                  "code": "W92000005",
+                  "label": "England"
+                },
+                "collection_authority": {
+                  "code": "W07000064",
+                  "label": "Manchester",
+                  "pointer": "www.manchester.com/"
+                },
+                "inforcement_period": {
+                  "commencement_date": "20050401",
+                  "expiration_date": null
+                },
+                "administration": {
+                  "compilation_date": "20260929T163335Z",
+                  "valuation_date": "20260929T163335Z",
+                  "total_of_all_valuations": "1001"
+                },
+                "list_entries": [
+                  {
+                    "id": {
+                      "value": "EEC13F4B-E43E-4C6D-ABD3-F6DDC0F331B3"
+                    },
+                    "designated_person": {
+                      "name": null,
+                      "address": null,
+                      "company_number": null
+                    },
+                    "use": {
+                      "description": "General Commercial Use",
+                      "composite_ind": "N",
+                      "part_exempt_ind": "N"
+                    },
+                    "valuation": {
+                      "value": "1",
+                      "method": {
+                        "code": "W07000064",
+                        "label": "Test valuation method"
+                      },
+                      "previous": null,
+                      "valuation_survey": {
+                        "survey": {
+                          "framework": {
+                            "code": "FRM_SVY_WAL_CTX_DWL_20280401_V0",
+                            "label": "Council Tax Dwellings Wales Precis 01-04-2028 v0"
+                          },
+                          "plot": {
+                            "size": null
+                          },
+                          "design": {
+                            "group": {
+                              "code": "03",
+                              "label": "Small basic dwellings, built before 1919"
+                            },
+                            "type": {
+                              "code": "HT",
+                              "label": "Mid-terrace house"
+                            }
+                          },
+                          "construction": {
+                            "age": {
+                              "code": "A",
+                              "label": "Pre-1900"
+                            },
+                            "modernised": "N",
+                            "lowest_floor_level": "0:00",
+                            "number_of_floor_levels": 2,
+                            "area": 83.5
+                          },
+                          "accomodation": {
+                            "total_number_of_rooms": 5,
+                            "number_of_bedrooms": 3,
+                            "number_of_bathrooms": 2,
+                            "conservatory": {
+                              "type": {
+                                "code": "N",
+                                "label": "No Conservatory Exists"
+                              },
+                              "area": null
+                            }
+                          },
+                          "facilities": {
+                            "central_heating": {
+                              "code": "N",
+                              "label": "None"
+                            }
+                          },
+                          "features": {
+                            "value_significant": [
+                              {
+                                "code": "HO",
+                                "label": "Penthouse"
+                              }
+                            ]
+                          },
+                          "outside": {
+                            "outbuildings": {
+                              "code": "X",
+                              "label": "Existence of outbuildings not known"
+                            },
+                            "parking": {
+                              "code": "SP",
+                              "label": "Street or Communal parking only"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "period": {
+                      "effective_from_date": "20050401T000000Z",
+                      "effective_to_date": null
+                    },
+                    "administration": {
+                      "alteration_date": "20260929T163335Z",
+                      "alteration_seq_no": "1",
+                      "entry_seq_no": "1",
+                      "judicially_ordered_by": null,
+                      "transitionally_certified": "Not Transitionally"
+                    },
+                    "workflow": {
+                      "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

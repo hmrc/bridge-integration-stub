@@ -1,0 +1,147 @@
+{
+  "_id": "/bridge-integration-stub/hip/voa/v1/search?postcode=HA402LP&listType=CVW,CVE&page=1&page_size=20",
+  "method": "GET",
+  "status": 200,
+  "response": {
+    "results": {
+      "page_size": 20,
+      "current_page": 1,
+      "total_results": 50,
+      "total_pages": 3,
+      "has_next": true,
+      "has_previous": false,
+      "records": [
+        {
+          "property": {
+            "id": {
+              "value": "5230974F-2038-412B-A981-CA3335A80D8C"
+            },
+            "address": {
+              "full": "1, Apartment 125 Block B, Manchester, M1 1AD"
+            },
+            "lists": [
+              {
+                "id": {
+                  "value": "1234567895657"
+                },
+                "class": {
+                  "code": "CVE",
+                  "meaning": "Council tax valuation list for a billing authority in England"
+                },
+                "country": {
+                  "code": "W92000005",
+                  "label": "England"
+                },
+                "collection_authority": {
+                  "code": "W07000065",
+                  "label": "Manchester",
+                  "pointer": "www.manchester.gov.uk"
+                },
+                "list_entries": [
+                  {
+                    "id": {
+                      "value": "EEC43F4B-E43E-4C6D-ABD3-F6DDC0F331B3"
+                    },
+                    "use": {
+                      "description": "Domestic Use"
+                    },
+                    "valuation": {
+                      "value": "C"
+                    },
+                    "period": {
+                      "effective_from_date": "20240401T000000Z",
+                      "effective_to_date": null
+                    }
+                  }
+                ]
+              },
+              {
+                "id": {
+                  "value": "1234567895658"
+                },
+                "class": {
+                  "code": "CSE",
+                  "meaning": "Council tax surcharge list for a billing authority in England"
+                },
+                "country": {
+                  "code": "W92000005",
+                  "label": "England"
+                },
+                "collection_authority": {
+                  "code": "W07000065",
+                  "label": "Manchester",
+                  "pointer": "www.manchester.gov.uk"
+                },
+                "list_entries": [
+                  {
+                    "id": {
+                      "value": "EEC43F4B-E43E-4C6D-ABD3-F6DDC0F331B4"
+                    },
+                    "use": {
+                      "description": "Domestic Use"
+                    },
+                    "valuation": {
+                      "value": "1"
+                    },
+                    "period": {
+                      "effective_from_date": "20240401T000000Z",
+                      "effective_to_date": null
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "property": {
+            "id": {
+              "value": "5130974F-2038-412B-A981-CA3335A80D8C"
+            },
+            "address": {
+              "full": "2, Apartment 125 Block B, Manchester, M1 1AD"
+            },
+            "lists": [
+              {
+                "id": {
+                  "value": "1234567895657"
+                },
+                "class": {
+                  "code": "CVE",
+                  "meaning": "Council tax valuation list for a billing authority in England"
+                },
+                "country": {
+                  "code": "W92000005",
+                  "label": "England"
+                },
+                "collection_authority": {
+                  "code": "W07000065",
+                  "label": "Manchester",
+                  "pointer": "www.manchester.gov.uk"
+                },
+                "list_entries": [
+                  {
+                    "id": {
+                      "value": "EEC43F4B-E40E-4C6D-ABD3-F6DDC0F331B4"
+                    },
+                    "use": {
+                      "description": "Domestic Use"
+                    },
+                    "valuation": {
+                      "value": "A"
+                    },
+                    "period": {
+                      "effective_from_date": "20230401T000000Z",
+                      "effective_to_date": null
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "last_updated_at": "20261110T135538Z"
+    }
+  }
+}
