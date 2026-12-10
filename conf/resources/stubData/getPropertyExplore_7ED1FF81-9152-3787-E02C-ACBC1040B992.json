@@ -1,0 +1,94 @@
+{
+  "_id": "/bridge-integration-stub/explore/7ED1FF81-9152-3787-E02C-ACBC1040B992?listType=CVW,CVE",
+  "method": "GET",
+  "status": 200,
+  "response": {
+    "results": {
+      "records": [
+        {
+          "data": {
+            "list": {
+              "id": {
+                "value": "1234567895657"
+              },
+              "class": {
+                "code": "CVE",
+                "meaning": "Council tax valuation list for a billing authority in England"
+              },
+              "country": {
+                "code": "W92000004",
+                "label": "England"
+              },
+              "collection_authority": {
+                "code": "W07000069",
+                "label": "Staffordshire Moorlands",
+                "pointer": "www.staffsmoorlands.gov.uk"
+              },
+              "inforcement_period": {
+                "commencement_date": "20050401",
+                "expiration_date": null
+              },
+              "administration": {
+                "compilation_date": "20261111T113824Z",
+                "valuation_date": "20261111T113824Z",
+                "total_of_all_valuations": null
+              }
+            },
+            "list_entry": {
+              "id": {
+                "value": "EE7621D6-2441-411A-A2AE-F55272D7F179"
+              },
+              "designated_person": {
+                "name": null,
+                "address": null,
+                "company_number": null
+              },
+              "property": {
+                "id": {
+                  "value": "7ED1FF81-9152-3787-E02C-ACBC1040B992"
+                },
+                "collection_authority_ref": null,
+                "address": {
+                  "full": "76 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG",
+                  "first_line": "1",
+                  "postcode": "E8 2BG",
+                  "known_as": null
+                },
+                "workflow": {
+                  "improvement_ind": "N"
+                }
+              },
+              "use": {
+                "description": "Purely domestic use properties only",
+                "composite_ind": "N",
+                "part_exempt_ind": "N"
+              },
+              "valuation": {
+                "value": "B",
+                "method": {
+                  "code": "V07000032",
+                  "label": "Test Valuation Method"
+                },
+                "previous": null
+              },
+              "period": {
+                "effective_from_date": "19930401T000000Z",
+                "effective_to_date": null
+              },
+              "administration": {
+                "alteration_date": "20261130T190603Z",
+                "alteration_seq_no": null,
+                "entry_seq_no": null,
+                "judicially_ordered_by": "V",
+                "transitionally_certified": "Not Transitionally"
+              },
+              "workflow": {
+                "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

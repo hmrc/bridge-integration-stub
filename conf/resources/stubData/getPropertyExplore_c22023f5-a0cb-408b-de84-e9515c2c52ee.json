@@ -1,0 +1,94 @@
+{
+  "_id": "/bridge-integration-stub/explore/c22023f5-a0cb-408b-de84-e9515c2c52ee?listType=CVW,CVE",
+  "method": "GET",
+  "status": 200,
+  "response": {
+    "results": {
+      "records": [
+        {
+          "data": {
+            "list": {
+              "id": {
+                "value": "cffd0f05-2d79-ed11-81ad-002248428304"
+              },
+              "class": {
+                "code": "CVW",
+                "meaning": "Council tax valuation list for a billing authority in Wales"
+              },
+              "country": {
+                "code": "W92000005",
+                "label": "Wales"
+              },
+              "collection_authority": {
+                "code": "W07000066",
+                "label": "Cardiff",
+                "pointer": "www.cardiff.gov.uk"
+              },
+              "inforcement_period": {
+                "commencement_date": "20050401",
+                "expiration_date": null
+              },
+              "administration": {
+                "compilation_date": "20261111T113824Z",
+                "valuation_date": "20261111T113824Z",
+                "total_of_all_valuations": null
+              }
+            },
+            "list_entry": {
+              "id": {
+                "value": "C76CE15F-FDA8-437B-AA15-D640D93AE406"
+              },
+              "designated_person": {
+                "name": null,
+                "address": null,
+                "company_number": null
+              },
+              "property": {
+                "id": {
+                  "value": "c22023f5-a0cb-408b-de84-e9515c2c52ee"
+                },
+                "collection_authority_ref": null,
+                "address": {
+                  "full": "151, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN",
+                  "first_line": "1",
+                  "postcode": "CF10 1BN",
+                  "known_as": null
+                },
+                "workflow": {
+                  "improvement_ind": "N"
+                }
+              },
+              "use": {
+                "description": "Purely domestic use properties only",
+                "composite_ind": "N",
+                "part_exempt_ind": "N"
+              },
+              "valuation": {
+                "value": "F",
+                "method": {
+                  "code": "V07000032",
+                  "label": "Test Valuation Method"
+                },
+                "previous": null
+              },
+              "period": {
+                "effective_from_date": "20110331T000000Z",
+                "effective_to_date": null
+              },
+              "administration": {
+                "alteration_date": "20261126T115136Z",
+                "alteration_seq_no": null,
+                "entry_seq_no": null,
+                "judicially_ordered_by": "V",
+                "transitionally_certified": "Not Transitionally"
+              },
+              "workflow": {
+                "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
