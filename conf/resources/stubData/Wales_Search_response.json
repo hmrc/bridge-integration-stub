@@ -6,11 +6,441 @@
     "results": {
       "page_size": 20,
       "current_page": 1,
-      "total_results": 21,
+      "total_results": 31,
       "total_pages": 2,
       "has_next": true,
       "has_previous": false,
       "records": [
+        {
+          "list": {
+            "id": {
+              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
+            },
+            "class": {
+              "code": "CVW",
+              "meaning": "Council tax valuation list for a billing authority in Wales"
+            },
+            "country": {
+              "code": "W92000005",
+              "label": "Wales"
+            },
+            "collection_authority": {
+              "code": "W07000066",
+              "label": "Cardiff",
+              "pointer": "www.cardiff.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "3B6B3517-A9BA-4429-B343-19B99B14788B"
+            },
+            "property": {
+              "id": {
+                "value": "845AA2AD-7A87-22B1-8202-7947F59D4E18"
+              },
+              "address": {
+                "full": "156, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "E"
+            },
+            "period": {
+              "effective_from_date": "20110526T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
+            },
+            "class": {
+              "code": "CVW",
+              "meaning": "Council tax valuation list for a billing authority in Wales"
+            },
+            "country": {
+              "code": "W92000005",
+              "label": "Wales"
+            },
+            "collection_authority": {
+              "code": "W07000066",
+              "label": "Cardiff",
+              "pointer": "www.cardiff.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "39FA2DF0-2243-4454-8C19-E3C8E1853778"
+            },
+            "property": {
+              "id": {
+                "value": "E83792AE-00FE-5982-6888-6619C292703B"
+              },
+              "address": {
+                "full": "157, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "E"
+            },
+            "period": {
+              "effective_from_date": "20110601T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
+            },
+            "class": {
+              "code": "CVW",
+              "meaning": "Council tax valuation list for a billing authority in Wales"
+            },
+            "country": {
+              "code": "W92000005",
+              "label": "Wales"
+            },
+            "collection_authority": {
+              "code": "W07000066",
+              "label": "Cardiff",
+              "pointer": "www.cardiff.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "1CD02DDD-4DEC-4D2E-B30A-5C6B79E1E6E0"
+            },
+            "property": {
+              "id": {
+                "value": "861E3B8E-9EA2-1E03-70B9-E3F7BE635212"
+              },
+              "address": {
+                "full": "158, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "F"
+            },
+            "period": {
+              "effective_from_date": "20110901T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
+            },
+            "class": {
+              "code": "CVW",
+              "meaning": "Council tax valuation list for a billing authority in Wales"
+            },
+            "country": {
+              "code": "W92000005",
+              "label": "Wales"
+            },
+            "collection_authority": {
+              "code": "W07000066",
+              "label": "Cardiff",
+              "pointer": "www.cardiff.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "79B17B8E-D1E1-4C22-82DD-5A85DD0A2ECA"
+            },
+            "property": {
+              "id": {
+                "value": "26EE185D-CACA-F399-26E7-B841FB8CD64D"
+              },
+              "address": {
+                "full": "159, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "E"
+            },
+            "period": {
+              "effective_from_date": "20110413T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
+            },
+            "class": {
+              "code": "CVW",
+              "meaning": "Council tax valuation list for a billing authority in Wales"
+            },
+            "country": {
+              "code": "W92000005",
+              "label": "Wales"
+            },
+            "collection_authority": {
+              "code": "W07000066",
+              "label": "Cardiff",
+              "pointer": "www.cardiff.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "E3E16544-C1D5-40BD-A58C-8D65B375BB85"
+            },
+            "property": {
+              "id": {
+                "value": "72D92C37-FCA2-383A-522A-BA7AD196A1F5"
+              },
+              "address": {
+                "full": "160, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "E"
+            },
+            "period": {
+              "effective_from_date": "20110826T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
+            },
+            "class": {
+              "code": "CVW",
+              "meaning": "Council tax valuation list for a billing authority in Wales"
+            },
+            "country": {
+              "code": "W92000005",
+              "label": "Wales"
+            },
+            "collection_authority": {
+              "code": "W07000066",
+              "label": "Cardiff",
+              "pointer": "www.cardiff.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "EAD5CB0F-724D-41A7-B9DC-F1502DAC06F8"
+            },
+            "property": {
+              "id": {
+                "value": "7BB3BEA8-5833-88AB-C502-B92E5356D1AA"
+              },
+              "address": {
+                "full": "161, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "F"
+            },
+            "period": {
+              "effective_from_date": "20110325T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
+            },
+            "class": {
+              "code": "CVW",
+              "meaning": "Council tax valuation list for a billing authority in Wales"
+            },
+            "country": {
+              "code": "W92000005",
+              "label": "Wales"
+            },
+            "collection_authority": {
+              "code": "W07000066",
+              "label": "Cardiff",
+              "pointer": "www.cardiff.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "A064BC54-6CDC-4285-A538-E025F4AE3E97"
+            },
+            "property": {
+              "id": {
+                "value": "1244CD26-54F7-7308-CD2E-04DA6A37E1A9"
+              },
+              "address": {
+                "full": "163, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "F"
+            },
+            "period": {
+              "effective_from_date": "20110331T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
+            },
+            "class": {
+              "code": "CVW",
+              "meaning": "Council tax valuation list for a billing authority in Wales"
+            },
+            "country": {
+              "code": "W92000005",
+              "label": "Wales"
+            },
+            "collection_authority": {
+              "code": "W07000066",
+              "label": "Cardiff",
+              "pointer": "www.cardiff.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "9478C4AC-F75C-4FD2-A4E3-C53DC68A5AB2"
+            },
+            "property": {
+              "id": {
+                "value": "D08E198C-C79F-923F-4E05-225186DFE647"
+              },
+              "address": {
+                "full": "165, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "E"
+            },
+            "period": {
+              "effective_from_date": "20110228T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
+            },
+            "class": {
+              "code": "CVW",
+              "meaning": "Council tax valuation list for a billing authority in Wales"
+            },
+            "country": {
+              "code": "W92000005",
+              "label": "Wales"
+            },
+            "collection_authority": {
+              "code": "W07000066",
+              "label": "Cardiff",
+              "pointer": "www.cardiff.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "85DB67D3-5D00-402C-8FCE-26C4A1916C82"
+            },
+            "property": {
+              "id": {
+                "value": "59900BE1-8046-C4F9-BEBE-5DFACC6F6CDB"
+              },
+              "address": {
+                "full": "166, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "F"
+            },
+            "period": {
+              "effective_from_date": "20110331T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
+            },
+            "class": {
+              "code": "CVW",
+              "meaning": "Council tax valuation list for a billing authority in Wales"
+            },
+            "country": {
+              "code": "W92000005",
+              "label": "Wales"
+            },
+            "collection_authority": {
+              "code": "W07000066",
+              "label": "Cardiff",
+              "pointer": "www.cardiff.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "CEEF6C83-0B89-47AD-A078-31881C30E9C9"
+            },
+            "property": {
+              "id": {
+                "value": "EE7852C4-F45D-A03D-1A22-5EF92EFA0E40"
+              },
+              "address": {
+                "full": "167, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "E"
+            },
+            "period": {
+              "effective_from_date": "20110330T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
         {
           "list": {
             "id": {
@@ -440,439 +870,9 @@
               "effective_to_date": null
             }
           }
-        },
-        {
-          "list": {
-            "id": {
-              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
-            },
-            "class": {
-              "code": "CVW",
-              "meaning": "Council tax valuation list for a billing authority in Wales"
-            },
-            "country": {
-              "code": "W92000005",
-              "label": "Wales"
-            },
-            "collection_authority": {
-              "code": "W07000066",
-              "label": "Cardiff",
-              "pointer": "www.cardiff.gov.uk"
-            }
-          },
-          "list_entry": {
-            "id": {
-              "value": "6D1B17BF-EA48-415B-BEE2-F8600CA619E3"
-            },
-            "property": {
-              "id": {
-                "value": "27b65009-d102-733d-d308-7938ea970465"
-              },
-              "address": {
-                "full": "150, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
-              }
-            },
-            "use": {
-              "description": "Purely domestic use properties only"
-            },
-            "valuation": {
-              "value": "E"
-            },
-            "period": {
-              "effective_from_date": "20110901T000000Z",
-              "effective_to_date": null
-            }
-          }
-        },
-        {
-          "list": {
-            "id": {
-              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
-            },
-            "class": {
-              "code": "CVW",
-              "meaning": "Council tax valuation list for a billing authority in Wales"
-            },
-            "country": {
-              "code": "W92000005",
-              "label": "Wales"
-            },
-            "collection_authority": {
-              "code": "W07000066",
-              "label": "Cardiff",
-              "pointer": "www.cardiff.gov.uk"
-            }
-          },
-          "list_entry": {
-            "id": {
-              "value": "C76CE15F-FDA8-437B-AA15-D640D93AE406"
-            },
-            "property": {
-              "id": {
-                "value": "c22023f5-a0cb-408b-de84-e9515c2c52ee"
-              },
-              "address": {
-                "full": "151, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
-              }
-            },
-            "use": {
-              "description": "Purely domestic use properties only"
-            },
-            "valuation": {
-              "value": "F"
-            },
-            "period": {
-              "effective_from_date": "20110331T000000Z",
-              "effective_to_date": null
-            }
-          }
-        },
-        {
-          "list": {
-            "id": {
-              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
-            },
-            "class": {
-              "code": "CVW",
-              "meaning": "Council tax valuation list for a billing authority in Wales"
-            },
-            "country": {
-              "code": "W92000005",
-              "label": "Wales"
-            },
-            "collection_authority": {
-              "code": "W07000066",
-              "label": "Cardiff",
-              "pointer": "www.cardiff.gov.uk"
-            }
-          },
-          "list_entry": {
-            "id": {
-              "value": "8D5BF272-E5E0-4DD2-9933-27FA191BD154"
-            },
-            "property": {
-              "id": {
-                "value": "a6adc4e7-c78e-fc55-436e-1d6a89f893c6"
-              },
-              "address": {
-                "full": "152, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
-              }
-            },
-            "use": {
-              "description": "Purely domestic use properties only"
-            },
-            "valuation": {
-              "value": "F"
-            },
-            "period": {
-              "effective_from_date": "20110330T000000Z",
-              "effective_to_date": null
-            }
-          }
-        },
-        {
-          "list": {
-            "id": {
-              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
-            },
-            "class": {
-              "code": "CVW",
-              "meaning": "Council tax valuation list for a billing authority in Wales"
-            },
-            "country": {
-              "code": "W92000005",
-              "label": "Wales"
-            },
-            "collection_authority": {
-              "code": "W07000066",
-              "label": "Cardiff",
-              "pointer": "www.cardiff.gov.uk"
-            }
-          },
-          "list_entry": {
-            "id": {
-              "value": "179F8E33-0BDF-4B89-91A7-EC5FCDB3E2D0"
-            },
-            "property": {
-              "id": {
-                "value": "55a25485-25fa-d7e4-2288-25047fab9d76"
-              },
-              "address": {
-                "full": "153, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
-              }
-            },
-            "use": {
-              "description": "Purely domestic use properties only"
-            },
-            "valuation": {
-              "value": "E"
-            },
-            "period": {
-              "effective_from_date": "20110404T000000Z",
-              "effective_to_date": null
-            }
-          }
-        },
-        {
-          "list": {
-            "id": {
-              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
-            },
-            "class": {
-              "code": "CVW",
-              "meaning": "Council tax valuation list for a billing authority in Wales"
-            },
-            "country": {
-              "code": "W92000005",
-              "label": "Wales"
-            },
-            "collection_authority": {
-              "code": "W07000066",
-              "label": "Cardiff",
-              "pointer": "www.cardiff.gov.uk"
-            }
-          },
-          "list_entry": {
-            "id": {
-              "value": "CB6E94D9-9192-41B0-8D19-6AFD6F3BA323"
-            },
-            "property": {
-              "id": {
-                "value": "11d08f96-48b9-13f3-8cfe-d0c20bb5ec71"
-              },
-              "address": {
-                "full": "154, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
-              }
-            },
-            "use": {
-              "description": "Purely domestic use properties only"
-            },
-            "valuation": {
-              "value": "F"
-            },
-            "period": {
-              "effective_from_date": "20110427T000000Z",
-              "effective_to_date": null
-            }
-          }
-        },
-        {
-          "list": {
-            "id": {
-              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
-            },
-            "class": {
-              "code": "CVW",
-              "meaning": "Council tax valuation list for a billing authority in Wales"
-            },
-            "country": {
-              "code": "W92000005",
-              "label": "Wales"
-            },
-            "collection_authority": {
-              "code": "W07000066",
-              "label": "Cardiff",
-              "pointer": "www.cardiff.gov.uk"
-            }
-          },
-          "list_entry": {
-            "id": {
-              "value": "87871C8E-F289-4E60-9FF3-B2F20DE4421A"
-            },
-            "property": {
-              "id": {
-                "value": "e0f24130-97bd-7287-2a14-ad1e7b201ba8"
-              },
-              "address": {
-                "full": "155, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
-              }
-            },
-            "use": {
-              "description": "Purely domestic use properties only"
-            },
-            "valuation": {
-              "value": "E"
-            },
-            "period": {
-              "effective_from_date": "20110408T000000Z",
-              "effective_to_date": null
-            }
-          }
-        },
-        {
-          "list": {
-            "id": {
-              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
-            },
-            "class": {
-              "code": "CVW",
-              "meaning": "Council tax valuation list for a billing authority in Wales"
-            },
-            "country": {
-              "code": "W92000005",
-              "label": "Wales"
-            },
-            "collection_authority": {
-              "code": "W07000066",
-              "label": "Cardiff",
-              "pointer": "www.cardiff.gov.uk"
-            }
-          },
-          "list_entry": {
-            "id": {
-              "value": "D734D9E4-C62E-4E8A-B9E4-21C927933404"
-            },
-            "property": {
-              "id": {
-                "value": "229e3153-6215-5e64-6091-88f2b390f228"
-              },
-              "address": {
-                "full": "162, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
-              }
-            },
-            "use": {
-              "description": "Purely domestic use properties only"
-            },
-            "valuation": {
-              "value": "E"
-            },
-            "period": {
-              "effective_from_date": "20110624T000000Z",
-              "effective_to_date": null
-            }
-          }
-        },
-        {
-          "list": {
-            "id": {
-              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
-            },
-            "class": {
-              "code": "CVW",
-              "meaning": "Council tax valuation list for a billing authority in Wales"
-            },
-            "country": {
-              "code": "W92000005",
-              "label": "Wales"
-            },
-            "collection_authority": {
-              "code": "W07000066",
-              "label": "Cardiff",
-              "pointer": "www.cardiff.gov.uk"
-            }
-          },
-          "list_entry": {
-            "id": {
-              "value": "945DEF8D-1FA7-40D8-9CE9-4C363815C384"
-            },
-            "property": {
-              "id": {
-                "value": "6a8a396f-bb4a-d1ff-a67b-f74c6e461f7c"
-              },
-              "address": {
-                "full": "164, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
-              }
-            },
-            "use": {
-              "description": "Purely domestic use properties only"
-            },
-            "valuation": {
-              "value": "F"
-            },
-            "period": {
-              "effective_from_date": "20110511T000000Z",
-              "effective_to_date": null
-            }
-          }
-        },
-        {
-          "list": {
-            "id": {
-              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
-            },
-            "class": {
-              "code": "CVW",
-              "meaning": "Council tax valuation list for a billing authority in Wales"
-            },
-            "country": {
-              "code": "W92000005",
-              "label": "Wales"
-            },
-            "collection_authority": {
-              "code": "W07000066",
-              "label": "Cardiff",
-              "pointer": "www.cardiff.gov.uk"
-            }
-          },
-          "list_entry": {
-            "id": {
-              "value": "318BE932-B9C8-41EC-B8C3-0B5F82DCE4B3"
-            },
-            "property": {
-              "id": {
-                "value": "70fc8e1f-8e42-726b-ddef-1ecddc340eba"
-              },
-              "address": {
-                "full": "183, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
-              }
-            },
-            "use": {
-              "description": "Purely domestic use properties only"
-            },
-            "valuation": {
-              "value": "E"
-            },
-            "period": {
-              "effective_from_date": "20110630T000000Z",
-              "effective_to_date": null
-            }
-          }
-        },
-        {
-          "list": {
-            "id": {
-              "value": "cffd0f05-2d79-ed11-81ad-002248428304"
-            },
-            "class": {
-              "code": "CVW",
-              "meaning": "Council tax valuation list for a billing authority in Wales"
-            },
-            "country": {
-              "code": "W92000005",
-              "label": "Wales"
-            },
-            "collection_authority": {
-              "code": "W07000066",
-              "label": "Cardiff",
-              "pointer": "www.cardiff.gov.uk"
-            }
-          },
-          "list_entry": {
-            "id": {
-              "value": "C88791C4-B4FA-4D8F-B6DC-53D471FDF26B"
-            },
-            "property": {
-              "id": {
-                "value": "008b63da-78dc-34c2-4bd3-208f8f71d5c7"
-              },
-              "address": {
-                "full": "184, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN"
-              }
-            },
-            "use": {
-              "description": "Purely domestic use properties only"
-            },
-            "valuation": {
-              "value": "Deleted"
-            },
-            "period": {
-              "effective_from_date": "20120509T000000Z",
-              "effective_to_date": null
-            }
-          }
         }
       ],
-      "last_updated_at": "20261127T102005Z"
+      "last_updated_at": "20261202T163602Z"
     }
   }
 }
