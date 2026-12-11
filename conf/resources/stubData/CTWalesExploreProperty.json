@@ -31,7 +31,7 @@
               "administration": {
                 "compilation_date": "20261111T113824Z",
                 "valuation_date": "20261111T113824Z",
-                "total_of_all_valuations": "1051"
+                "total_of_all_valuations": null
               }
             },
             "list_entry": {
@@ -47,7 +47,7 @@
                 "id": {
                   "value": "9ffbc889-0374-3e96-1ef9-5a0b38857bb8"
                 },
-                "collection_authority_ref": "273996000100",
+                "collection_authority_ref": null,
                 "address": {
                   "full": "BUTCHERS TENEMENT FARM IPSTONES EDGE, IPSTONES, STOKE-ON-TRENT, ST10 2LP",
                   "first_line": "BUTCHERS TENAMENT",
@@ -60,7 +60,7 @@
               },
               "use": {
                 "description": "Mixed use properties only",
-                "composite_ind": "C",
+                "composite_ind": "Y",
                 "part_exempt_ind": "N"
               },
               "valuation": {
@@ -77,10 +77,10 @@
               },
               "administration": {
                 "alteration_date": "20261120T200759Z",
-                "alteration_seq_no": "1",
-                "entry_seq_no": "1",
+                "alteration_seq_no": null,
+                "entry_seq_no": null,
                 "judicially_ordered_by": "V",
-                "transitionally_certified": "Not Transitionally"
+                "transitionally_certified": "N"
               },
               "workflow": {
                 "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -114,7 +114,7 @@
               "administration": {
                 "compilation_date": "20261111T113824Z",
                 "valuation_date": "20261111T113824Z",
-                "total_of_all_valuations": "1051"
+                "total_of_all_valuations": null
               }
             },
             "list_entry": {
@@ -130,7 +130,7 @@
                 "id": {
                   "value": "9ffbc889-0374-3e96-1ef9-5a0b38857bb8"
                 },
-                "collection_authority_ref": "273996000100",
+                "collection_authority_ref": null,
                 "address": {
                   "full": "BUTCHERS TENEMENT FARM IPSTONES EDGE, IPSTONES, STOKE-ON-TRENT, ST10 2LP",
                   "first_line": "BUTCHERS TENAMENT",
@@ -143,7 +143,7 @@
               },
               "use": {
                 "description": "Mixed use properties only",
-                "composite_ind": "C",
+                "composite_ind": "Y",
                 "part_exempt_ind": "N"
               },
               "valuation": {
@@ -160,10 +160,10 @@
               },
               "administration": {
                 "alteration_date": "20261120T200759Z",
-                "alteration_seq_no": "1",
-                "entry_seq_no": "1",
+                "alteration_seq_no": null,
+                "entry_seq_no": null,
                 "judicially_ordered_by": "C",
-                "transitionally_certified": "Transitionally Certified"
+                "transitionally_certified": "Y"
               },
               "workflow": {
                 "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -197,7 +197,7 @@
               "administration": {
                 "compilation_date": "20261111T113824Z",
                 "valuation_date": "20261111T113824Z",
-                "total_of_all_valuations": "1051"
+                "total_of_all_valuations": null
               }
             },
             "list_entry": {
@@ -213,7 +213,7 @@
                 "id": {
                   "value": "9ffbc889-0374-3e96-1ef9-5a0b38857bb8"
                 },
-                "collection_authority_ref": "273996000001",
+                "collection_authority_ref": null,
                 "address": {
                   "full": "BUTCHERS TENEMENT FARM IPSTONES EDGE, IPSTONES, STOKE-ON-TRENT, ST10 2LP",
                   "first_line": "BUTCHERS TENAMENT",
@@ -243,10 +243,10 @@
               },
               "administration": {
                 "alteration_date": "20261121T150045Z",
-                "alteration_seq_no": "1",
-                "entry_seq_no": "1",
+                "alteration_seq_no": null,
+                "entry_seq_no": null,
                 "judicially_ordered_by": "V",
-                "transitionally_certified": "Not Transitionally"
+                "transitionally_certified": "N"
               },
               "workflow": {
                 "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -280,7 +280,7 @@
               "administration": {
                 "compilation_date": "20261111T113824Z",
                 "valuation_date": "20261111T113824Z",
-                "total_of_all_valuations": "1051"
+                "total_of_all_valuations": null
               }
             },
             "list_entry": {
@@ -296,7 +296,7 @@
                 "id": {
                   "value": "9ffbc889-0374-3e96-1ef9-5a0b38857bb8"
                 },
-                "collection_authority_ref": "273996000001",
+                "collection_authority_ref": null,
                 "address": {
                   "full": "BUTCHERS TENEMENT FARM IPSTONES EDGE, IPSTONES, STOKE-ON-TRENT, ST10 2LP",
                   "first_line": "BUTCHERS TENAMENT",
@@ -309,7 +309,7 @@
               },
               "use": {
                 "description": "Mixed use properties only",
-                "composite_ind": "C",
+                "composite_ind": "Y",
                 "part_exempt_ind": "N"
               },
               "valuation": {
@@ -326,10 +326,10 @@
               },
               "administration": {
                 "alteration_date": "20261121T150045Z",
-                "alteration_seq_no": "1",
-                "entry_seq_no": "1",
+                "alteration_seq_no": null,
+                "entry_seq_no": null,
                 "judicially_ordered_by": "C",
-                "transitionally_certified": "Transitionally Certified"
+                "transitionally_certified": "Y"
               },
               "workflow": {
                 "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
