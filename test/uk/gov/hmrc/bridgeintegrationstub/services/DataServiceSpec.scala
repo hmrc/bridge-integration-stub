@@ -22,10 +22,11 @@ import uk.gov.hmrc.bridgeintegrationstub.helpers.TestSupport
 import uk.gov.hmrc.bridgeintegrationstub.models.DataModel
 import uk.gov.hmrc.bridgeintegrationstub.repositories.DataRepository
 import uk.gov.hmrc.mongo.test.DefaultPlayMongoRepositorySupport
+import org.mongodb.scala.SingleObservableFuture
 
 class DataServiceSpec extends TestSupport with DefaultPlayMongoRepositorySupport[DataModel]{
 
-  override lazy val repository = new DataRepository(mongoComponent)
+  override val repository = new DataRepository(mongoComponent)
   lazy val service = new DataService(mongoComponent)
 
   "DataService" should {
