@@ -17,11 +17,12 @@
 package uk.gov.hmrc.bridgeintegrationstub.services
 
 import org.mongodb.scala.bson.Document
-import org.mongodb.scala.model.Filters.{and, equal}
-import org.mongodb.scala.result.{DeleteResult, InsertOneResult}
 import uk.gov.hmrc.mongo.MongoComponent
 import uk.gov.hmrc.bridgeintegrationstub.models.DataModel
 import uk.gov.hmrc.bridgeintegrationstub.repositories.DataRepository
+import org.mongodb.scala._
+import org.mongodb.scala.model.Filters.{and, equal}
+import org.mongodb.scala.result.{DeleteResult, InsertOneResult}
 
 import java.util.regex.Pattern
 import javax.inject.Inject
