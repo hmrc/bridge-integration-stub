@@ -1,0 +1,448 @@
+{
+  "_id": "/bridge-integration-stub/hip/voa/v1/search?postcode=E82BG&listType=CVW,CVE&page=2&page_size=20",
+  "method": "GET",
+  "status": 200,
+  "response": {
+    "results": {
+      "page_size": 20,
+      "current_page": 2,
+      "total_results": 30,
+      "total_pages": 2,
+      "has_next": false,
+      "has_previous": true,
+      "records": [
+        {
+          "list": {
+            "id": {
+              "value": "1234567895657"
+            },
+            "class": {
+              "code": "CVE",
+              "meaning": "Council tax valuation list for a billing authority in England"
+            },
+            "country": {
+              "code": "W92000004",
+              "label": "England"
+            },
+            "collection_authority": {
+              "code": "W07000069",
+              "label": "Staffordshire Moorlands",
+              "pointer": "www.staffsmoorlands.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "2F2DAA5D-C2E8-4089-B082-6F301856DBFB"
+            },
+            "property": {
+              "id": {
+                "value": "BB5A7F72-9542-07FB-8081-B1236FF9394C"
+              },
+              "address": {
+                "full": "91 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "B"
+            },
+            "period": {
+              "effective_from_date": "19930401T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "1234567895657"
+            },
+            "class": {
+              "code": "CVE",
+              "meaning": "Council tax valuation list for a billing authority in England"
+            },
+            "country": {
+              "code": "W92000004",
+              "label": "England"
+            },
+            "collection_authority": {
+              "code": "W07000069",
+              "label": "Staffordshire Moorlands",
+              "pointer": "www.staffsmoorlands.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "04C09CCD-88B9-4F7A-884B-0ECD8B5BB105"
+            },
+            "property": {
+              "id": {
+                "value": "F111F068-6E4C-A0E3-471F-1E41B60F10E1"
+              },
+              "address": {
+                "full": "92 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "B"
+            },
+            "period": {
+              "effective_from_date": "19930401T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "1234567895657"
+            },
+            "class": {
+              "code": "CVE",
+              "meaning": "Council tax valuation list for a billing authority in England"
+            },
+            "country": {
+              "code": "W92000004",
+              "label": "England"
+            },
+            "collection_authority": {
+              "code": "W07000069",
+              "label": "Staffordshire Moorlands",
+              "pointer": "www.staffsmoorlands.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "889BAA8D-25A0-4EDD-B844-1156CDEEC975"
+            },
+            "property": {
+              "id": {
+                "value": "9A258512-8A2E-B96F-4984-803B15ED019A"
+              },
+              "address": {
+                "full": "93 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "C"
+            },
+            "period": {
+              "effective_from_date": "19930401T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "1234567895657"
+            },
+            "class": {
+              "code": "CVE",
+              "meaning": "Council tax valuation list for a billing authority in England"
+            },
+            "country": {
+              "code": "W92000004",
+              "label": "England"
+            },
+            "collection_authority": {
+              "code": "W07000069",
+              "label": "Staffordshire Moorlands",
+              "pointer": "www.staffsmoorlands.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "A8008B9A-E57F-4F8F-88A6-C2AEF4DB671E"
+            },
+            "property": {
+              "id": {
+                "value": "C692A86F-C5A0-4616-3921-EC313F65305F"
+              },
+              "address": {
+                "full": "94 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "B"
+            },
+            "period": {
+              "effective_from_date": "19930401T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "1234567895657"
+            },
+            "class": {
+              "code": "CVE",
+              "meaning": "Council tax valuation list for a billing authority in England"
+            },
+            "country": {
+              "code": "W92000004",
+              "label": "England"
+            },
+            "collection_authority": {
+              "code": "W07000069",
+              "label": "Staffordshire Moorlands",
+              "pointer": "www.staffsmoorlands.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "5EB254C9-E3DD-46C6-AC41-624D69F01392"
+            },
+            "property": {
+              "id": {
+                "value": "73292799-1474-FE24-7A1B-5FEECD421274"
+              },
+              "address": {
+                "full": "95 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "C"
+            },
+            "period": {
+              "effective_from_date": "19930401T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "1234567895657"
+            },
+            "class": {
+              "code": "CVE",
+              "meaning": "Council tax valuation list for a billing authority in England"
+            },
+            "country": {
+              "code": "W92000004",
+              "label": "England"
+            },
+            "collection_authority": {
+              "code": "W07000069",
+              "label": "Staffordshire Moorlands",
+              "pointer": "www.staffsmoorlands.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "F268F084-80E5-48A4-8CD3-004CFBD5E18A"
+            },
+            "property": {
+              "id": {
+                "value": "DAFFBAA7-8081-BDFA-2D74-7C188EEE6E7D"
+              },
+              "address": {
+                "full": "96 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "B"
+            },
+            "period": {
+              "effective_from_date": "19930401T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "1234567895657"
+            },
+            "class": {
+              "code": "CVE",
+              "meaning": "Council tax valuation list for a billing authority in England"
+            },
+            "country": {
+              "code": "W92000004",
+              "label": "England"
+            },
+            "collection_authority": {
+              "code": "W07000069",
+              "label": "Staffordshire Moorlands",
+              "pointer": "www.staffsmoorlands.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "386D79FB-0595-4D43-9112-15B5D014C704"
+            },
+            "property": {
+              "id": {
+                "value": "55315C46-0DF7-3E6B-BE76-D377945AFAFD"
+              },
+              "address": {
+                "full": "97 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "C"
+            },
+            "period": {
+              "effective_from_date": "19930401T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "1234567895657"
+            },
+            "class": {
+              "code": "CVE",
+              "meaning": "Council tax valuation list for a billing authority in England"
+            },
+            "country": {
+              "code": "W92000004",
+              "label": "England"
+            },
+            "collection_authority": {
+              "code": "W07000069",
+              "label": "Staffordshire Moorlands",
+              "pointer": "www.staffsmoorlands.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "63B3CC41-DC1E-4939-863C-596D083FC2F4"
+            },
+            "property": {
+              "id": {
+                "value": "B396BE41-E942-1649-5F43-79E329EE8124"
+              },
+              "address": {
+                "full": "98 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "B"
+            },
+            "period": {
+              "effective_from_date": "19930401T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "1234567895657"
+            },
+            "class": {
+              "code": "CVE",
+              "meaning": "Council tax valuation list for a billing authority in England"
+            },
+            "country": {
+              "code": "W92000004",
+              "label": "England"
+            },
+            "collection_authority": {
+              "code": "W07000069",
+              "label": "Staffordshire Moorlands",
+              "pointer": "www.staffsmoorlands.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "2F73BE84-2421-4AB3-BAB0-ED075CB525C1"
+            },
+            "property": {
+              "id": {
+                "value": "e5f5c27d-84b7-e46c-7529-50759e23ce18"
+              },
+              "address": {
+                "full": "99 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG"
+              }
+            },
+            "use": {
+              "description": "Domestic Use"
+            },
+            "valuation": {
+              "value": "C"
+            },
+            "period": {
+              "effective_from_date": "19930104T000000Z",
+              "effective_to_date": null
+            }
+          }
+        },
+        {
+          "list": {
+            "id": {
+              "value": "1234567895657"
+            },
+            "class": {
+              "code": "CVE",
+              "meaning": "Council tax valuation list for a billing authority in England"
+            },
+            "country": {
+              "code": "W92000004",
+              "label": "England"
+            },
+            "collection_authority": {
+              "code": "W07000069",
+              "label": "Staffordshire Moorlands",
+              "pointer": "www.staffsmoorlands.gov.uk"
+            }
+          },
+          "list_entry": {
+            "id": {
+              "value": "12B6E535-C0C7-406E-B952-3581938DE537"
+            },
+            "property": {
+              "id": {
+                "value": "0C7137AC-F659-A848-25FB-CC2B929C86E9"
+              },
+              "address": {
+                "full": "100 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG"
+              }
+            },
+            "use": {
+              "description": "Purely domestic use properties only"
+            },
+            "valuation": {
+              "value": "B"
+            },
+            "period": {
+              "effective_from_date": "19930401T000000Z",
+              "effective_to_date": null
+            }
+          }
+        }
+      ],
+      "last_updated_at": "20261214T105040Z"
+    }
+  }
+}

@@ -25,7 +25,7 @@
                 "pointer": "www.staffsmoorlands.gov.uk"
               },
               "inforcement_period": {
-                "commencement_date": "20050401",
+                "commencement_date": "20050281",
                 "expiration_date": null
               },
               "administration": {
@@ -36,7 +36,7 @@
             },
             "list_entry": {
               "id": {
-                "value": "159C846F-1337-4476-88E2-C7F2408FA15B"
+                "value": "159C846F-1337-4476-88E2-C7F2288FA15B"
               },
               "designated_person": {
                 "name": null,
@@ -72,7 +72,7 @@
                 "previous": null
               },
               "period": {
-                "effective_from_date": "19930401T000000Z",
+                "effective_from_date": "19930281T000000Z",
                 "effective_to_date": null
               },
               "administration": {
@@ -80,7 +80,7 @@
                 "alteration_seq_no": null,
                 "entry_seq_no": null,
                 "judicially_ordered_by": "V",
-                "transitionally_certified": "Not Transitionally"
+                "transitionally_certified": "N"
               },
               "workflow": {
                 "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"

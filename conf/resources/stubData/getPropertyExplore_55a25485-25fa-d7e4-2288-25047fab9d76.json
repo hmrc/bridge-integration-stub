@@ -20,7 +20,7 @@
                 "label": "Wales"
               },
               "collection_authority": {
-                "code": "W07000066",
+                "code": "W04800066",
                 "label": "Cardiff",
                 "pointer": "www.cardiff.gov.uk"
               },
@@ -66,7 +66,7 @@
               "valuation": {
                 "value": "E",
                 "method": {
-                  "code": "V07000032",
+                  "code": "V04800032",
                   "label": "Test Valuation Method"
                 },
                 "previous": null
@@ -83,7 +83,7 @@
                 "transitionally_certified": "Not Transitionally"
               },
               "workflow": {
-                "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
+                "creating_job_id": "R5R875-B52D043-F745863-66ZZZ"
               }
             }
           }

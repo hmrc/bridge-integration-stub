@@ -3,14 +3,14 @@
   "method": "GET",
   "status": 200,
   "response": {
-    "$schema": "./SCHEMA_V4.json",
+    "$schema": "./SCHEMA_V2.json",
     "job": {
       "id": null,
       "idx": "1",
       "name": "LOCAL_TAXATION_DOMAIN_JOB",
       "label": "Enquiry About Altering A Local Taxation List",
       "description": "Job for making enquiries about alterations to local taxation lists.",
-      "origination": "20261202T115559Z",
+      "origination": "20261214T112620Z",
       "termination": null,
       "category": {
         "code": "LTX-DOM-JOB",
@@ -45,12 +45,7 @@
           "loading": {
             "readying": {},
             "assuring": {},
-            "signing": {
-              "inputs": {
-                "hash": "onNnxcM0XuW3YCJfVQkD1xdchSOljYaehll/gDNMnK8=",
-                "signature": null
-              }
-            },
+            "signing": {},
             "encrypting": {},
             "sending": {}
           }
@@ -105,14 +100,14 @@
               ],
               "foreign_names": [
                 {
-                  "system": "CDB",
+                  "system": "Government_Gateway",
                   "location": "UK",
                   "value": "273996000001"
                 }
               ],
               "foreign_labels": [
                 {
-                  "system": "CDB",
+                  "system": "Government_Gateway",
                   "location": "UK",
                   "value": "273996000001"
                 }
@@ -162,14 +157,14 @@
                     ],
                     "foreign_names": [
                       {
-                        "system": "HMRC-VOA-CDB",
+                        "system": "Government_Gateway",
                         "location": "rating_list.name",
                         "value": "1234567895657"
                       }
                     ],
                     "foreign_labels": [
                       {
-                        "system": "HMRC-VOA-CDB",
+                        "system": "Government_Gateway",
                         "location": "rating_list.label",
                         "value": "1234567895657"
                       }
@@ -195,7 +190,7 @@
                   },
                   "protodata": [
                     {
-                      "mime_type": "application/json",
+                      "mime_type": "image/jpeg",
                       "label": "List Blob",
                       "is_pointer": false,
                       "pointer": "",
@@ -275,14 +270,14 @@
                         ],
                         "foreign_names": [
                           {
-                            "system": "HMRC-VOA-CDB",
+                            "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
                             "value": "B321899E-713F-43E8-91FF-DC53009CBC85"
                           }
                         ],
                         "foreign_labels": [
                           {
-                            "system": "HMRC-VOA-CDB",
+                            "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
                             "value": "5BF99540-F291-4619-B213-FA1C666BD546"
                           }
@@ -319,7 +314,7 @@
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
                           "judicially_ordered_by": "V",
-                          "transitionally_certified": "Not Transitionally"
+                          "transitionally_certified": "N"
                         },
                         "workflow": {
                           "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -327,7 +322,7 @@
                       },
                       "protodata": [
                         {
-                          "mime_type": "application/json",
+                          "mime_type": "image/jpeg",
                           "label": "ListEntry Blob",
                           "is_pointer": false,
                           "pointer": "",
@@ -379,7 +374,7 @@
             },
             "protodata": [
               {
-                "mime_type": "text/plain",
+                "mime_type": "image/jpeg",
                 "label": "Notes",
                 "is_pointer": false,
                 "pointer": "",
@@ -699,14 +694,14 @@
               ],
               "foreign_names": [
                 {
-                  "system": "CDB",
+                  "system": "Government_Gateway",
                   "location": "UK",
                   "value": "273996000001"
                 }
               ],
               "foreign_labels": [
                 {
-                  "system": "CDB",
+                  "system": "Government_Gateway",
                   "location": "UK",
                   "value": "273996000001"
                 }
@@ -756,14 +751,14 @@
                     ],
                     "foreign_names": [
                       {
-                        "system": "HMRC-VOA-CDB",
+                        "system": "Government_Gateway",
                         "location": "rating_list.name",
                         "value": "1234567895657"
                       }
                     ],
                     "foreign_labels": [
                       {
-                        "system": "HMRC-VOA-CDB",
+                        "system": "Government_Gateway",
                         "location": "rating_list.label",
                         "value": "1234567895657"
                       }
@@ -789,7 +784,7 @@
                   },
                   "protodata": [
                     {
-                      "mime_type": "application/json",
+                      "mime_type": "image/jpeg",
                       "label": "List Blob",
                       "is_pointer": false,
                       "pointer": "",
@@ -869,14 +864,14 @@
                         ],
                         "foreign_names": [
                           {
-                            "system": "HMRC-VOA-CDB",
+                            "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
                             "value": "B321899E-713F-43E8-91FF-DC53009CBC85"
                           }
                         ],
                         "foreign_labels": [
                           {
-                            "system": "HMRC-VOA-CDB",
+                            "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
                             "value": "5BF99540-F291-4619-B213-FA1C666BD546"
                           }
@@ -913,7 +908,7 @@
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
                           "judicially_ordered_by": "V",
-                          "transitionally_certified": "Not Transitionally"
+                          "transitionally_certified": "N"
                         },
                         "workflow": {
                           "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -921,7 +916,7 @@
                       },
                       "protodata": [
                         {
-                          "mime_type": "application/json",
+                          "mime_type": "image/jpeg",
                           "label": "ListEntry Blob",
                           "is_pointer": false,
                           "pointer": "",
@@ -973,7 +968,7 @@
             },
             "protodata": [
               {
-                "mime_type": "text/plain",
+                "mime_type": "image/jpeg",
                 "label": "Notes",
                 "is_pointer": false,
                 "pointer": "",

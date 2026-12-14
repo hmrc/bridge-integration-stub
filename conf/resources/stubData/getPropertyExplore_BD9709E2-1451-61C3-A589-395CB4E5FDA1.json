@@ -29,8 +29,8 @@
                 "expiration_date": null
               },
               "administration": {
-                "compilation_date": "20261111T113824Z",
-                "valuation_date": "20261111T113824Z",
+                "compilation_date": "20261111T113564Z",
+                "valuation_date": "20261111T113564Z",
                 "total_of_all_valuations": null
               }
             },
@@ -76,7 +76,7 @@
                 "effective_to_date": null
               },
               "administration": {
-                "alteration_date": "20261130T230803Z",
+                "alteration_date": "20261130T230543Z",
                 "alteration_seq_no": null,
                 "entry_seq_no": null,
                 "judicially_ordered_by": "V",
