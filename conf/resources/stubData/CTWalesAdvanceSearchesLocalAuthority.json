@@ -50,7 +50,7 @@
             },
             "period": {
               "effective_from_date": "19930401T000000Z",
-              "effective_to_date": "NULL"
+              "effective_to_date": null
             }
           }
         },
@@ -93,7 +93,7 @@
             },
             "period": {
               "effective_from_date": "19940731T000000Z",
-              "effective_to_date": "NULL"
+              "effective_to_date": null
             }
           }
         },
@@ -179,7 +179,7 @@
             },
             "period": {
               "effective_from_date": "19930401T000000Z",
-              "effective_to_date": "NULL"
+              "effective_to_date": null
             }
           }
         },
@@ -222,7 +222,7 @@
             },
             "period": {
               "effective_from_date": "19940831T000000Z",
-              "effective_to_date": "NULL"
+              "effective_to_date": null
             }
           }
         },
@@ -265,7 +265,7 @@
             },
             "period": {
               "effective_from_date": "19930401T000000Z",
-              "effective_to_date": "NULL"
+              "effective_to_date": null
             }
           }
         },

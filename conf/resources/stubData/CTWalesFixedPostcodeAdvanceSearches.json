@@ -50,7 +50,7 @@
             },
             "period": {
               "effective_from_date": "19930401T000000Z",
-              "effective_to_date": "NULL"
+              "effective_to_date": null
             }
           }
         }
