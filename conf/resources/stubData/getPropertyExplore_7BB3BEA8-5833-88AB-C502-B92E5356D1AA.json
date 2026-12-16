@@ -9,7 +9,7 @@
           "data": {
             "list": {
               "id": {
-                "value": "cffd0f05-2d53-ed11-55ad-002248428304"
+                "value": "cffd0f05-2d79-ed11-81ad-002248428304"
               },
               "class": {
                 "code": "CVW",
@@ -29,8 +29,8 @@
                 "expiration_date": null
               },
               "administration": {
-                "compilation_date": "20261111T113564Z",
-                "valuation_date": "20261111T113564Z",
+                "compilation_date": "20261111T113824Z",
+                "valuation_date": "20261111T113824Z",
                 "total_of_all_valuations": null
               }
             },
@@ -80,7 +80,7 @@
                 "alteration_seq_no": null,
                 "entry_seq_no": null,
                 "judicially_ordered_by": "V",
-                "transitionally_certified": "Not Transitionally"
+                "transitionally_certified": "N"
               },
               "workflow": {
                 "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"

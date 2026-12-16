@@ -36,7 +36,7 @@
             },
             "list_entry": {
               "id": {
-                "value": "0EF4B77B-849E-4BAC-902C-4A1410551DF0"
+                "value": "0EF4B77B-873E-4BAC-902C-4A1410551DF0"
               },
               "designated_person": {
                 "name": null,
@@ -76,14 +76,14 @@
                 "effective_to_date": null
               },
               "administration": {
-                "alteration_date": "20261130T230519Z",
+                "alteration_date": "20261130T230759Z",
                 "alteration_seq_no": null,
                 "entry_seq_no": null,
                 "judicially_ordered_by": "V",
-                "transitionally_certified": "Not Transitionally"
+                "transitionally_certified": "N"
               },
               "workflow": {
-                "creating_job_id": "R5R851-B52D043-F527863-66ZZZ"
+                "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
               }
             }
           }

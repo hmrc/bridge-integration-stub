@@ -80,10 +80,10 @@
                 "alteration_seq_no": null,
                 "entry_seq_no": null,
                 "judicially_ordered_by": "V",
-                "transitionally_certified": "Not Transitionally"
+                "transitionally_certified": "N"
               },
               "workflow": {
-                "creating_job_id": "R5R851-B52D043-F527863-66ZZZ"
+                "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
               }
             }
           }
