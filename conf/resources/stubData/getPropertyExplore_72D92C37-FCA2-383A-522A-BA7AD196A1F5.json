@@ -36,7 +36,7 @@
             },
             "list_entry": {
               "id": {
-                "value": "E3E16544-C1D5-40BD-A40C-8D65B375BB85"
+                "value": "E3E16544-C1D5-40BD-A58C-8D65B375BB85"
               },
               "designated_person": {
                 "name": null,
@@ -80,7 +80,7 @@
                 "alteration_seq_no": null,
                 "entry_seq_no": null,
                 "judicially_ordered_by": "V",
-                "transitionally_certified": "Not Transitionally"
+                "transitionally_certified": "N"
               },
               "workflow": {
                 "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
