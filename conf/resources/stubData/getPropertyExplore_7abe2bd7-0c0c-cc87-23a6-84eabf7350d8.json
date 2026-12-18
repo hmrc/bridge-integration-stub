@@ -25,7 +25,7 @@
                 "pointer": "www.staffsmoorlands.gov.uk"
               },
               "inforcement_period": {
-                "commencement_date": "20050401",
+                "commencement_date": "20050401T000000Z",
                 "expiration_date": null
               },
               "administration": {
@@ -108,7 +108,7 @@
                 "pointer": "www.staffsmoorlands.gov.uk"
               },
               "inforcement_period": {
-                "commencement_date": "20050401",
+                "commencement_date": "20050401T000000Z",
                 "expiration_date": null
               },
               "administration": {

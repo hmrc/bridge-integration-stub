@@ -3,14 +3,14 @@
   "method": "GET",
   "status": 200,
   "response": {
-    "$schema": "./SCHEMA_V4.json",
+    "$schema": "./SCHEMA.json",
     "job": {
       "id": null,
       "idx": "1",
       "name": "LOCAL_TAXATION_DOMAIN_JOB",
       "label": "Enquiry About Altering A Local Taxation List",
       "description": "Job for making enquiries about alterations to local taxation lists.",
-      "origination": "20261201T113322Z",
+      "origination": "20261218T122529Z",
       "termination": null,
       "category": {
         "code": "LTX-DOM-JOB",
@@ -45,12 +45,7 @@
           "loading": {
             "readying": {},
             "assuring": {},
-            "signing": {
-              "inputs": {
-                "hash": "VdKSMxHWavfkoEwpMOvNV/MOpQnKIncJHZoNxbyqm7k=",
-                "signature": null
-              }
-            },
+            "signing": {},
             "encrypting": {},
             "sending": {}
           }
@@ -105,14 +100,14 @@
               ],
               "foreign_names": [
                 {
-                  "system": "CDB",
+                  "system": "Government_Gateway",
                   "location": "UK",
                   "value": "273996000001"
                 }
               ],
               "foreign_labels": [
                 {
-                  "system": "CDB",
+                  "system": "Government_Gateway",
                   "location": "UK",
                   "value": "273996000001"
                 }
@@ -162,14 +157,14 @@
                     ],
                     "foreign_names": [
                       {
-                        "system": "HMRC-VOA-CDB",
+                        "system": "Government_Gateway",
                         "location": "rating_list.name",
                         "value": "1234567895657"
                       }
                     ],
                     "foreign_labels": [
                       {
-                        "system": "HMRC-VOA-CDB",
+                        "system": "Government_Gateway",
                         "location": "rating_list.label",
                         "value": "1234567895657"
                       }
@@ -184,7 +179,7 @@
                       "pointer": "www.staffsmoorlands.gov.uk"
                     },
                     "inforcement_period": {
-                      "commencement_date": "20050401",
+                      "commencement_date": "20050401T000000Z",
                       "expiration_date": null
                     },
                     "administration": {
@@ -195,10 +190,10 @@
                   },
                   "protodata": [
                     {
-                      "mime_type": "application/json",
+                      "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":3}"
                     }
                   ],
@@ -275,14 +270,14 @@
                         ],
                         "foreign_names": [
                           {
-                            "system": "HMRC-VOA-CDB",
+                            "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
                             "value": "6556AC23-01AC-4E56-8B33-ACF3491A2D43"
                           }
                         ],
                         "foreign_labels": [
                           {
-                            "system": "HMRC-VOA-CDB",
+                            "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
                             "value": "BE0D7D35-7A42-4149-BC74-5DCE4E58A6C9"
                           }
@@ -298,7 +293,7 @@
                         },
                         "use": {
                           "description": "Mixed use properties only",
-                          "composite_ind": "C",
+                          "composite_ind": "Y",
                           "part_exempt_ind": "N"
                         },
                         "valuation": {
@@ -319,7 +314,7 @@
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
                           "judicially_ordered_by": "V",
-                          "transitionally_certified": "Not Transitionally"
+                          "transitionally_certified": "N"
                         },
                         "workflow": {
                           "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -327,10 +322,10 @@
                       },
                       "protodata": [
                         {
-                          "mime_type": "application/json",
+                          "mime_type": "image/jpeg",
                           "label": "ListEntry Blob",
-                          "is_pointer": false,
-                          "pointer": "",
+                          "is_pointer": true,
+                          "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                           "data": "{\"listEntryId\":3286}"
                         }
                       ],
@@ -379,10 +374,10 @@
             },
             "protodata": [
               {
-                "mime_type": "text/plain",
+                "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                 "data": "Property note 1"
               }
             ],
@@ -699,14 +694,14 @@
               ],
               "foreign_names": [
                 {
-                  "system": "CDB",
+                  "system": "Government_Gateway",
                   "location": "UK",
                   "value": "273996000001"
                 }
               ],
               "foreign_labels": [
                 {
-                  "system": "CDB",
+                  "system": "Government_Gateway",
                   "location": "UK",
                   "value": "273996000001"
                 }
@@ -756,14 +751,14 @@
                     ],
                     "foreign_names": [
                       {
-                        "system": "HMRC-VOA-CDB",
+                        "system": "Government_Gateway",
                         "location": "rating_list.name",
                         "value": "1234567895657"
                       }
                     ],
                     "foreign_labels": [
                       {
-                        "system": "HMRC-VOA-CDB",
+                        "system": "Government_Gateway",
                         "location": "rating_list.label",
                         "value": "1234567895657"
                       }
@@ -778,7 +773,7 @@
                       "pointer": "www.staffsmoorlands.gov.uk"
                     },
                     "inforcement_period": {
-                      "commencement_date": "20050401",
+                      "commencement_date": "20050401T000000Z",
                       "expiration_date": null
                     },
                     "administration": {
@@ -789,10 +784,10 @@
                   },
                   "protodata": [
                     {
-                      "mime_type": "application/json",
+                      "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":3}"
                     }
                   ],
@@ -869,14 +864,14 @@
                         ],
                         "foreign_names": [
                           {
-                            "system": "HMRC-VOA-CDB",
+                            "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
                             "value": "6556AC23-01AC-4E56-8B33-ACF3491A2D43"
                           }
                         ],
                         "foreign_labels": [
                           {
-                            "system": "HMRC-VOA-CDB",
+                            "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
                             "value": "BE0D7D35-7A42-4149-BC74-5DCE4E58A6C9"
                           }
@@ -892,7 +887,7 @@
                         },
                         "use": {
                           "description": "Mixed use properties only",
-                          "composite_ind": "C",
+                          "composite_ind": "Y",
                           "part_exempt_ind": "N"
                         },
                         "valuation": {
@@ -913,7 +908,7 @@
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
                           "judicially_ordered_by": "V",
-                          "transitionally_certified": "Not Transitionally"
+                          "transitionally_certified": "N"
                         },
                         "workflow": {
                           "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -921,10 +916,10 @@
                       },
                       "protodata": [
                         {
-                          "mime_type": "application/json",
+                          "mime_type": "image/jpeg",
                           "label": "ListEntry Blob",
-                          "is_pointer": false,
-                          "pointer": "",
+                          "is_pointer": true,
+                          "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                           "data": "{\"listEntryId\":3286}"
                         }
                       ],
@@ -973,10 +968,10 @@
             },
             "protodata": [
               {
-                "mime_type": "text/plain",
+                "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                 "data": "Property note 1"
               }
             ],
