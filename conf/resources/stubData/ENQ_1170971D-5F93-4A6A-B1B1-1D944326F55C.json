@@ -1,16 +1,16 @@
 {
-  "_id": "/bridge-integration-stub/hip/voa/v1/job/councilTaxProposal?listEntryId=84FACC39-1BD3-499A-A348-CAB31BB14C3B&listType=CVE",
+  "_id": "/bridge-integration-stub/hip/voa/v1/job/councilTaxProposal?listEntryId=1170971D-5F93-4A6A-B1B1-1D944326F55C&listType=CVE",
   "method": "GET",
   "status": 200,
   "response": {
-    "$schema": "./SCHEMA_V2.json",
+    "$schema": "./SCHEMA.json",
     "job": {
       "id": null,
       "idx": "1",
       "name": "LOCAL_TAXATION_DOMAIN_JOB",
       "label": "Enquiry About Altering A Local Taxation List",
       "description": "Job for making enquiries about alterations to local taxation lists.",
-      "origination": "20261214T111900Z",
+      "origination": "20261218T153955Z",
       "termination": null,
       "category": {
         "code": "LTX-DOM-JOB",
@@ -71,12 +71,12 @@
       "compartments": {
         "properties": [
           {
-            "id": 1692,
-            "idx": "1.1692.1",
+            "id": 1645,
+            "idx": "1.1645.1",
             "name": "LOCAL_TAXATION_DOMAIN_PROPERTY",
             "label": "1, AMHURST ROAD, LONDON, E8 2BG",
             "description": null,
-            "origination": "20261130T122958Z",
+            "origination": "20261120T185618Z",
             "termination": null,
             "category": {
               "code": "LTX-DOM-PRP",
@@ -95,7 +95,7 @@
                 {
                   "system": "HMRC-VO_VOS-CTX",
                   "location": "hmrc/vos/ctx/properties",
-                  "value": "83B58557-1910-7490-BCFD-0B11767475B7"
+                  "value": "e0e16046-059d-eaa8-52b7-8f468f2d0cbe"
                 }
               ],
               "foreign_names": [
@@ -113,8 +113,8 @@
                 }
               ],
               "address": {
-                "full": "73 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG",
-                "first_line": "1",
+                "full": "87 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG",
+                "first_line": "87",
                 "postcode": "E8 2BG",
                 "known_as": null
               },
@@ -192,8 +192,8 @@
                     {
                       "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":3}"
                     }
                   ],
@@ -236,12 +236,12 @@
                   "compartments": {},
                   "items": [
                     {
-                      "id": 3345,
-                      "idx": "1.3345.1",
+                      "id": 3283,
+                      "idx": "1.3283.1",
                       "name": "List Entry 1",
                       "label": "Rating List Entry 1",
                       "description": "Seeded test rating list entry",
-                      "origination": "20261130T122958Z",
+                      "origination": "20261120T185618Z",
                       "termination": null,
                       "category": {
                         "code": "LTX-DOM-LEN",
@@ -260,26 +260,26 @@
                           {
                             "system": "HMRC-VO_VOS-CTX",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "84FACC39-1BD3-499A-A348-CAB31BB14C3B"
+                            "value": "1170971D-5F93-4A6A-B1B1-1D944326F55C"
                           },
                           {
                             "system": "National_Address_Gazetteer",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "1DAB1A2D-A82D-41A6-B3F5-7815811D85F3"
+                            "value": "97F3B289-1BE2-421B-9BE5-CC15167B5647"
                           }
                         ],
                         "foreign_names": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
-                            "value": "714FA1D6-B56F-4B6E-8FFF-B85AD45A37D8"
+                            "value": "B321899E-713F-43E8-91FF-DC53009CBC85"
                           }
                         ],
                         "foreign_labels": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
-                            "value": "9C20EAB8-16DE-450E-84D1-B2EEFD144A97"
+                            "value": "5BF99540-F291-4619-B213-FA1C666BD546"
                           }
                         ],
                         "designated_person": {
@@ -288,11 +288,11 @@
                           "company_number": null
                         },
                         "property": {
-                          "local_id": 1692,
-                          "source_id": "83B58557-1910-7490-BCFD-0B11767475B7"
+                          "local_id": 1645,
+                          "source_id": "e0e16046-059d-eaa8-52b7-8f468f2d0cbe"
                         },
                         "use": {
-                          "description": "Purely domestic use properties only",
+                          "description": "Domestic Use",
                           "composite_ind": "N",
                           "part_exempt_ind": "N"
                         },
@@ -306,11 +306,11 @@
                           "valuations": []
                         },
                         "period": {
-                          "effective_from_date": "19930401T000000Z",
+                          "effective_from_date": "19930104T000000Z",
                           "effective_to_date": null
                         },
                         "administration": {
-                          "alteration_date": "20261130T122958Z",
+                          "alteration_date": "20261120T185618Z",
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
                           "judicially_ordered_by": "V",
@@ -326,7 +326,7 @@
                           "label": "ListEntry Blob",
                           "is_pointer": false,
                           "pointer": "",
-                          "data": "{\"listEntryId\":3345}"
+                          "data": "{\"listEntryId\":3283}"
                         }
                       ],
                       "metadata": {
@@ -376,8 +376,8 @@
               {
                 "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                 "data": "Property note 1"
               }
             ],
@@ -665,12 +665,12 @@
         ],
         "products": [
           {
-            "id": 1692,
+            "id": 1645,
             "idx": "1.4.1",
             "name": "LOCAL_TAXATION_DOMAIN_PROPERTY",
             "label": "1, AMHURST ROAD, LONDON, E8 2BG",
             "description": null,
-            "origination": "20261130T122958Z",
+            "origination": "20261120T185618Z",
             "termination": null,
             "category": {
               "code": "LTX-DOM-PRP",
@@ -689,7 +689,7 @@
                 {
                   "system": "HMRC-VO_VOS-CTX",
                   "location": "hmrc/vos/ctx/properties",
-                  "value": "83B58557-1910-7490-BCFD-0B11767475B7"
+                  "value": "e0e16046-059d-eaa8-52b7-8f468f2d0cbe"
                 }
               ],
               "foreign_names": [
@@ -707,8 +707,8 @@
                 }
               ],
               "address": {
-                "full": "73 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG",
-                "first_line": "1",
+                "full": "87 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG",
+                "first_line": "87",
                 "postcode": "E8 2BG",
                 "known_as": null
               },
@@ -786,8 +786,8 @@
                     {
                       "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":3}"
                     }
                   ],
@@ -830,12 +830,12 @@
                   "compartments": {},
                   "items": [
                     {
-                      "id": 3345,
+                      "id": 3283,
                       "idx": "1.4.1.1.1",
                       "name": "List Entry 1",
                       "label": "Rating List Entry 1",
                       "description": "Seeded test rating list entry",
-                      "origination": "20261130T122958Z",
+                      "origination": "20261120T185618Z",
                       "termination": null,
                       "category": {
                         "code": "LTX-DOM-LEN",
@@ -854,26 +854,26 @@
                           {
                             "system": "HMRC-VO_VOS-CTX",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "84FACC39-1BD3-499A-A348-CAB31BB14C3B"
+                            "value": "1170971D-5F93-4A6A-B1B1-1D944326F55C"
                           },
                           {
                             "system": "National_Address_Gazetteer",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "1DAB1A2D-A82D-41A6-B3F5-7815811D85F3"
+                            "value": "97F3B289-1BE2-421B-9BE5-CC15167B5647"
                           }
                         ],
                         "foreign_names": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
-                            "value": "714FA1D6-B56F-4B6E-8FFF-B85AD45A37D8"
+                            "value": "B321899E-713F-43E8-91FF-DC53009CBC85"
                           }
                         ],
                         "foreign_labels": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
-                            "value": "9C20EAB8-16DE-450E-84D1-B2EEFD144A97"
+                            "value": "5BF99540-F291-4619-B213-FA1C666BD546"
                           }
                         ],
                         "designated_person": {
@@ -882,11 +882,11 @@
                           "company_number": null
                         },
                         "property": {
-                          "local_id": 1692,
-                          "source_id": "83B58557-1910-7490-BCFD-0B11767475B7"
+                          "local_id": 1645,
+                          "source_id": "e0e16046-059d-eaa8-52b7-8f468f2d0cbe"
                         },
                         "use": {
-                          "description": "Purely domestic use properties only",
+                          "description": "Domestic Use",
                           "composite_ind": "N",
                           "part_exempt_ind": "N"
                         },
@@ -900,11 +900,11 @@
                           "valuations": []
                         },
                         "period": {
-                          "effective_from_date": "19930401T000000Z",
+                          "effective_from_date": "19930104T000000Z",
                           "effective_to_date": null
                         },
                         "administration": {
-                          "alteration_date": "20261130T122958Z",
+                          "alteration_date": "20261120T185618Z",
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
                           "judicially_ordered_by": "V",
@@ -920,7 +920,7 @@
                           "label": "ListEntry Blob",
                           "is_pointer": false,
                           "pointer": "",
-                          "data": "{\"listEntryId\":3345}"
+                          "data": "{\"listEntryId\":3283}"
                         }
                       ],
                       "metadata": {
@@ -970,8 +970,8 @@
               {
                 "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                 "data": "Property note 1"
               }
             ],

@@ -73,7 +73,7 @@
               },
               "period": {
                 "effective_from_date": "20110630T000000Z",
-                "effective_to_date": "20110630T000000Z"
+                "effective_to_date": null
               },
               "administration": {
                 "alteration_date": "20261125T142159Z",
@@ -156,7 +156,7 @@
               },
               "period": {
                 "effective_from_date": "20110630T000000Z",
-                "effective_to_date": null
+                "effective_to_date": "20110630T000000Z"
               },
               "administration": {
                 "alteration_date": "20261125T142159Z",
