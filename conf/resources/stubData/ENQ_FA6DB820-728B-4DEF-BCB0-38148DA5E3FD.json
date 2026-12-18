@@ -1,5 +1,5 @@
 {
-  "_id": "/bridge-integration-stub/hip/voa/v1/job/councilTaxProposal?listEntryId=318BE932-B9C8-41EC-B8C3-0B5F82DCE4B3&listType=CVW",
+  "_id": "/bridge-integration-stub/hip/voa/v1/job/councilTaxProposal?listEntryId=FA6DB820-728B-4DEF-BCB0-38148DA5E3FD&listType=CVW",
   "method": "GET",
   "status": 200,
   "response": {
@@ -10,7 +10,7 @@
       "name": "LOCAL_TAXATION_DOMAIN_JOB",
       "label": "Enquiry About Altering A Local Taxation List",
       "description": "Job for making enquiries about alterations to local taxation lists.",
-      "origination": "20261218T154924Z",
+      "origination": "20261218T161917Z",
       "termination": null,
       "category": {
         "code": "LTX-DOM-JOB",
@@ -236,10 +236,10 @@
                   "compartments": {},
                   "items": [
                     {
-                      "id": 3314,
-                      "idx": "1.3314.1",
-                      "name": "List Entry 2",
-                      "label": "Rating List Entry 2",
+                      "id": 3313,
+                      "idx": "1.3313.1",
+                      "name": "List Entry 1",
+                      "label": "Rating List Entry 1",
                       "description": "Seeded test rating list entry",
                       "origination": "20261125T142159Z",
                       "termination": null,
@@ -260,26 +260,26 @@
                           {
                             "system": "HMRC-VO_VOS-CTX",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "318BE932-B9C8-41EC-B8C3-0B5F82DCE4B3"
+                            "value": "FA6DB820-728B-4DEF-BCB0-38148DA5E3FD"
                           },
                           {
                             "system": "National_Address_Gazetteer",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "C731E449-710C-4CEA-A38D-336D651ACDAB"
+                            "value": "7C9196E7-4EF8-47A9-8253-88D7B28CE403"
                           }
                         ],
                         "foreign_names": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
-                            "value": "076CB9C4-FEEC-46FA-833A-6F00B9CD4555"
+                            "value": "5E886C7A-E7A2-453F-A27B-74202014B35F"
                           }
                         ],
                         "foreign_labels": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
-                            "value": "95320BB2-7828-4C15-9E5B-7ACA20049988"
+                            "value": "453B4304-DDEE-4FA4-84CE-2364243D82AB"
                           }
                         ],
                         "designated_person": {
@@ -307,14 +307,14 @@
                         },
                         "period": {
                           "effective_from_date": "20110630T000000Z",
-                          "effective_to_date": "20110630T000000Z"
+                          "effective_to_date": null
                         },
                         "administration": {
                           "alteration_date": "20261125T142159Z",
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
-                          "judicially_ordered_by": "C",
-                          "transitionally_certified": "Y"
+                          "judicially_ordered_by": "V",
+                          "transitionally_certified": "N"
                         },
                         "workflow": {
                           "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -326,7 +326,7 @@
                           "label": "ListEntry Blob",
                           "is_pointer": true,
                           "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
-                          "data": "{\"listEntryId\":3314}"
+                          "data": "{\"listEntryId\":3313}"
                         }
                       ],
                       "metadata": {
@@ -830,10 +830,10 @@
                   "compartments": {},
                   "items": [
                     {
-                      "id": 3314,
+                      "id": 3313,
                       "idx": "1.4.1.1.1",
-                      "name": "List Entry 2",
-                      "label": "Rating List Entry 2",
+                      "name": "List Entry 1",
+                      "label": "Rating List Entry 1",
                       "description": "Seeded test rating list entry",
                       "origination": "20261125T142159Z",
                       "termination": null,
@@ -854,26 +854,26 @@
                           {
                             "system": "HMRC-VO_VOS-CTX",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "318BE932-B9C8-41EC-B8C3-0B5F82DCE4B3"
+                            "value": "FA6DB820-728B-4DEF-BCB0-38148DA5E3FD"
                           },
                           {
                             "system": "National_Address_Gazetteer",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "C731E449-710C-4CEA-A38D-336D651ACDAB"
+                            "value": "7C9196E7-4EF8-47A9-8253-88D7B28CE403"
                           }
                         ],
                         "foreign_names": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
-                            "value": "076CB9C4-FEEC-46FA-833A-6F00B9CD4555"
+                            "value": "5E886C7A-E7A2-453F-A27B-74202014B35F"
                           }
                         ],
                         "foreign_labels": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
-                            "value": "95320BB2-7828-4C15-9E5B-7ACA20049988"
+                            "value": "453B4304-DDEE-4FA4-84CE-2364243D82AB"
                           }
                         ],
                         "designated_person": {
@@ -901,14 +901,14 @@
                         },
                         "period": {
                           "effective_from_date": "20110630T000000Z",
-                          "effective_to_date": "20110630T000000Z"
+                          "effective_to_date": null
                         },
                         "administration": {
                           "alteration_date": "20261125T142159Z",
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
-                          "judicially_ordered_by": "C",
-                          "transitionally_certified": "Y"
+                          "judicially_ordered_by": "V",
+                          "transitionally_certified": "N"
                         },
                         "workflow": {
                           "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -920,7 +920,7 @@
                           "label": "ListEntry Blob",
                           "is_pointer": true,
                           "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
-                          "data": "{\"listEntryId\":3314}"
+                          "data": "{\"listEntryId\":3313}"
                         }
                       ],
                       "metadata": {
