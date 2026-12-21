@@ -1,16 +1,16 @@
 {
-  "_id": "/bridge-integration-stub/hip/voa/v1/job/councilTaxProposal?listEntryId=B4DC2DC6-FEDB-4648-9AB5-44EB51E1CCE1&listType=CVE",
+  "_id": "/bridge-integration-stub/hip/voa/v1/job/councilTaxProposal?listEntryId=2F73BE84-2421-4AB3-BAB0-ED075CB525C1&listType=CVE",
   "method": "GET",
   "status": 200,
   "response": {
-    "$schema": "./SCHEMA_V2.json",
+    "$schema": "./SCHEMA.json",
     "job": {
       "id": null,
       "idx": "1",
       "name": "LOCAL_TAXATION_DOMAIN_JOB",
       "label": "Enquiry About Altering A Local Taxation List",
       "description": "Job for making enquiries about alterations to local taxation lists.",
-      "origination": "20261214T114601Z",
+      "origination": "20261218T173557Z",
       "termination": null,
       "category": {
         "code": "LTX-DOM-JOB",
@@ -71,12 +71,12 @@
       "compartments": {
         "properties": [
           {
-            "id": 1694,
-            "idx": "1.1694.1",
+            "id": 1646,
+            "idx": "1.1646.1",
             "name": "LOCAL_TAXATION_DOMAIN_PROPERTY",
-            "label": "1, AMHURST ROAD, LONDON, E8 2BG",
+            "label": "2, AMHURST ROAD, LONDON, E8 2BG",
             "description": null,
-            "origination": "20261130T183802Z",
+            "origination": "20261120T185618Z",
             "termination": null,
             "category": {
               "code": "LTX-DOM-PRP",
@@ -95,26 +95,26 @@
                 {
                   "system": "HMRC-VO_VOS-CTX",
                   "location": "hmrc/vos/ctx/properties",
-                  "value": "FB4ED991-E163-3890-FD4F-E60ADBEB6E9F"
+                  "value": "e5f5c27d-84b7-e46c-7529-50759e23ce18"
                 }
               ],
               "foreign_names": [
                 {
                   "system": "Government_Gateway",
                   "location": "UK",
-                  "value": "273996000001"
+                  "value": "273996000002"
                 }
               ],
               "foreign_labels": [
                 {
                   "system": "Government_Gateway",
                   "location": "UK",
-                  "value": "273996000001"
+                  "value": "273996000002"
                 }
               ],
               "address": {
-                "full": "88 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG",
-                "first_line": "1",
+                "full": "99 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG",
+                "first_line": "99",
                 "postcode": "E8 2BG",
                 "known_as": null
               },
@@ -192,8 +192,8 @@
                     {
                       "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":3}"
                     }
                   ],
@@ -236,12 +236,12 @@
                   "compartments": {},
                   "items": [
                     {
-                      "id": 3347,
-                      "idx": "1.3347.1",
-                      "name": "List Entry 1",
-                      "label": "Rating List Entry 1",
+                      "id": 3284,
+                      "idx": "1.3284.1",
+                      "name": "List Entry 2",
+                      "label": "Rating List Entry 2",
                       "description": "Seeded test rating list entry",
-                      "origination": "20261130T183802Z",
+                      "origination": "20261120T185618Z",
                       "termination": null,
                       "category": {
                         "code": "LTX-DOM-LEN",
@@ -260,26 +260,26 @@
                           {
                             "system": "HMRC-VO_VOS-CTX",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "B4DC2DC6-FEDB-4648-9AB5-44EB51E1CCE1"
+                            "value": "2F73BE84-2421-4AB3-BAB0-ED075CB525C1"
                           },
                           {
                             "system": "National_Address_Gazetteer",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "99BC82E3-EFBB-4DFE-9F29-280F3D0582DE"
+                            "value": "82490F84-6F84-4007-9CBB-5933FB15DFA9"
                           }
                         ],
                         "foreign_names": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
-                            "value": "C4BD8EC1-3569-48C8-92B5-DABEF8C28573"
+                            "value": "BDE77522-E209-4782-86A2-6B552C286AE2"
                           }
                         ],
                         "foreign_labels": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
-                            "value": "A1B8DEFD-5D7C-4E03-93A4-496CEF37C1E1"
+                            "value": "F0674EE3-C364-41F4-B41E-69F5CBA93F71"
                           }
                         ],
                         "designated_person": {
@@ -288,16 +288,16 @@
                           "company_number": null
                         },
                         "property": {
-                          "local_id": 1694,
-                          "source_id": "FB4ED991-E163-3890-FD4F-E60ADBEB6E9F"
+                          "local_id": 1646,
+                          "source_id": "e5f5c27d-84b7-e46c-7529-50759e23ce18"
                         },
                         "use": {
-                          "description": "Purely domestic use properties only",
+                          "description": "Domestic Use",
                           "composite_ind": "N",
                           "part_exempt_ind": "N"
                         },
                         "valuation": {
-                          "value": "B",
+                          "value": "C",
                           "method": {
                             "code": "V07000032",
                             "label": "Test Valuation Method"
@@ -306,15 +306,15 @@
                           "valuations": []
                         },
                         "period": {
-                          "effective_from_date": "19930401T000000Z",
+                          "effective_from_date": "19930104T000000Z",
                           "effective_to_date": null
                         },
                         "administration": {
-                          "alteration_date": "20261130T183802Z",
+                          "alteration_date": "20261120T185618Z",
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
-                          "judicially_ordered_by": "V",
-                          "transitionally_certified": "N"
+                          "judicially_ordered_by": "C",
+                          "transitionally_certified": "Y"
                         },
                         "workflow": {
                           "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -326,7 +326,7 @@
                           "label": "ListEntry Blob",
                           "is_pointer": false,
                           "pointer": "",
-                          "data": "{\"listEntryId\":3347}"
+                          "data": "{\"listEntryId\":3284}"
                         }
                       ],
                       "metadata": {
@@ -376,9 +376,9 @@
               {
                 "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
-                "data": "Property note 1"
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
+                "data": "Property note 2"
               }
             ],
             "metadata": {
@@ -665,12 +665,12 @@
         ],
         "products": [
           {
-            "id": 1694,
+            "id": 1646,
             "idx": "1.4.1",
             "name": "LOCAL_TAXATION_DOMAIN_PROPERTY",
-            "label": "1, AMHURST ROAD, LONDON, E8 2BG",
+            "label": "2, AMHURST ROAD, LONDON, E8 2BG",
             "description": null,
-            "origination": "20261130T183802Z",
+            "origination": "20261120T185618Z",
             "termination": null,
             "category": {
               "code": "LTX-DOM-PRP",
@@ -689,26 +689,26 @@
                 {
                   "system": "HMRC-VO_VOS-CTX",
                   "location": "hmrc/vos/ctx/properties",
-                  "value": "FB4ED991-E163-3890-FD4F-E60ADBEB6E9F"
+                  "value": "e5f5c27d-84b7-e46c-7529-50759e23ce18"
                 }
               ],
               "foreign_names": [
                 {
                   "system": "Government_Gateway",
                   "location": "UK",
-                  "value": "273996000001"
+                  "value": "273996000002"
                 }
               ],
               "foreign_labels": [
                 {
                   "system": "Government_Gateway",
                   "location": "UK",
-                  "value": "273996000001"
+                  "value": "273996000002"
                 }
               ],
               "address": {
-                "full": "88 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG",
-                "first_line": "1",
+                "full": "99 EVELYN COURT, AMHURST ROAD, HACKNEY, LONDON, E8 2BG",
+                "first_line": "99",
                 "postcode": "E8 2BG",
                 "known_as": null
               },
@@ -786,8 +786,8 @@
                     {
                       "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":3}"
                     }
                   ],
@@ -830,12 +830,12 @@
                   "compartments": {},
                   "items": [
                     {
-                      "id": 3347,
+                      "id": 3284,
                       "idx": "1.4.1.1.1",
-                      "name": "List Entry 1",
-                      "label": "Rating List Entry 1",
+                      "name": "List Entry 2",
+                      "label": "Rating List Entry 2",
                       "description": "Seeded test rating list entry",
-                      "origination": "20261130T183802Z",
+                      "origination": "20261120T185618Z",
                       "termination": null,
                       "category": {
                         "code": "LTX-DOM-LEN",
@@ -854,26 +854,26 @@
                           {
                             "system": "HMRC-VO_VOS-CTX",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "B4DC2DC6-FEDB-4648-9AB5-44EB51E1CCE1"
+                            "value": "2F73BE84-2421-4AB3-BAB0-ED075CB525C1"
                           },
                           {
                             "system": "National_Address_Gazetteer",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "99BC82E3-EFBB-4DFE-9F29-280F3D0582DE"
+                            "value": "82490F84-6F84-4007-9CBB-5933FB15DFA9"
                           }
                         ],
                         "foreign_names": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
-                            "value": "C4BD8EC1-3569-48C8-92B5-DABEF8C28573"
+                            "value": "BDE77522-E209-4782-86A2-6B552C286AE2"
                           }
                         ],
                         "foreign_labels": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
-                            "value": "A1B8DEFD-5D7C-4E03-93A4-496CEF37C1E1"
+                            "value": "F0674EE3-C364-41F4-B41E-69F5CBA93F71"
                           }
                         ],
                         "designated_person": {
@@ -882,16 +882,16 @@
                           "company_number": null
                         },
                         "property": {
-                          "local_id": 1694,
-                          "source_id": "FB4ED991-E163-3890-FD4F-E60ADBEB6E9F"
+                          "local_id": 1646,
+                          "source_id": "e5f5c27d-84b7-e46c-7529-50759e23ce18"
                         },
                         "use": {
-                          "description": "Purely domestic use properties only",
+                          "description": "Domestic Use",
                           "composite_ind": "N",
                           "part_exempt_ind": "N"
                         },
                         "valuation": {
-                          "value": "B",
+                          "value": "C",
                           "method": {
                             "code": "V07000032",
                             "label": "Test Valuation Method"
@@ -900,15 +900,15 @@
                           "valuations": []
                         },
                         "period": {
-                          "effective_from_date": "19930401T000000Z",
+                          "effective_from_date": "19930104T000000Z",
                           "effective_to_date": null
                         },
                         "administration": {
-                          "alteration_date": "20261130T183802Z",
+                          "alteration_date": "20261120T185618Z",
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
-                          "judicially_ordered_by": "V",
-                          "transitionally_certified": "N"
+                          "judicially_ordered_by": "C",
+                          "transitionally_certified": "Y"
                         },
                         "workflow": {
                           "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -920,7 +920,7 @@
                           "label": "ListEntry Blob",
                           "is_pointer": false,
                           "pointer": "",
-                          "data": "{\"listEntryId\":3347}"
+                          "data": "{\"listEntryId\":3284}"
                         }
                       ],
                       "metadata": {
@@ -970,9 +970,9 @@
               {
                 "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
-                "data": "Property note 1"
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
+                "data": "Property note 2"
               }
             ],
             "metadata": {
