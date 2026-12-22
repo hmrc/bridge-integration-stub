@@ -10,7 +10,7 @@
       "name": "LOCAL_TAXATION_DOMAIN_JOB",
       "label": "Enquiry About Altering A Local Taxation List",
       "description": "Job for making enquiries about alterations to local taxation lists.",
-      "origination": "20261214T125619Z",
+      "origination": "20261221T120004Z",
       "termination": null,
       "category": {
         "code": "LTX-DOM-JOB",
@@ -192,8 +192,8 @@
                     {
                       "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":1}"
                     }
                   ],
@@ -324,8 +324,8 @@
                         {
                           "mime_type": "image/jpeg",
                           "label": "ListEntry Blob",
-                          "is_pointer": false,
-                          "pointer": "",
+                          "is_pointer": true,
+                          "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                           "data": "{\"listEntryId\":3319}"
                         }
                       ],
@@ -376,8 +376,8 @@
               {
                 "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                 "data": "Property note 1"
               }
             ],
@@ -435,12 +435,12 @@
               "meaning": "Local Taxation Domain PERSON"
             },
             "type": {
-              "code": "",
-              "meaning": ""
+              "code": "NAT",
+              "meaning": "An actual human being"
             },
             "class": {
-              "code": "",
-              "meaning": ""
+              "code": "UNH",
+              "meaning": "A person having an unhindered right of abode within the UK"
             },
             "data": {
               "foreign_ids": [],
@@ -518,8 +518,8 @@
                   "meaning": "The persona of a person that is, or will become, liable to pay an LGFA tax to a collection authority"
                 },
                 "class": {
-                  "code": "",
-                  "meaning": ""
+                  "code": "CTP",
+                  "meaning": "The manifestation of a person who is or potentially will become liable to pay council tax in respect of dwellings situated in England and Wales"
                 },
                 "data": {
                   "foreign_ids": [],
@@ -786,8 +786,8 @@
                     {
                       "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":1}"
                     }
                   ],
@@ -918,8 +918,8 @@
                         {
                           "mime_type": "image/jpeg",
                           "label": "ListEntry Blob",
-                          "is_pointer": false,
-                          "pointer": "",
+                          "is_pointer": true,
+                          "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                           "data": "{\"listEntryId\":3319}"
                         }
                       ],
@@ -970,8 +970,8 @@
               {
                 "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                 "data": "Property note 1"
               }
             ],
@@ -1027,12 +1027,12 @@
               "meaning": "Local Taxation Domain PERSON"
             },
             "type": {
-              "code": "",
-              "meaning": ""
+              "code": "NAT",
+              "meaning": "An actual human being"
             },
             "class": {
-              "code": "",
-              "meaning": ""
+              "code": "UNH",
+              "meaning": "A person having an unhindered right of abode within the UK"
             },
             "data": {
               "foreign_ids": [],
@@ -1110,8 +1110,8 @@
                   "meaning": "The persona of a person that is, or will become, liable to pay an LGFA tax to a collection authority"
                 },
                 "class": {
-                  "code": "",
-                  "meaning": ""
+                  "code": "CTP",
+                  "meaning": "The manifestation of a person who is or potentially will become liable to pay council tax in respect of dwellings situated in England and Wales"
                 },
                 "data": {
                   "foreign_ids": [],
@@ -1201,8 +1201,8 @@
               "meaning": "A record relating to a unit of property that hosts the values required by a collection authority to calculate and determine a persons liability for a local taxation charge"
             },
             "class": {
-              "code": "",
-              "meaning": ""
+              "code": "CRW",
+              "meaning": "Council tax residents charge for dwellings in Wales"
             },
             "data": {
               "foreign_ids": [],
@@ -1303,8 +1303,8 @@
               "meaning": "A record relating to a unit of property that hosts the values required by a collection authority to calculate and determine a persons liability for a local taxation charge"
             },
             "class": {
-              "code": "",
-              "meaning": ""
+              "code": "CRW",
+              "meaning": "Council tax residents charge for dwellings in Wales"
             },
             "data": {
               "foreign_ids": [],

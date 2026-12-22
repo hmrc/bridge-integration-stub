@@ -1,5 +1,5 @@
 {
-  "_id": "/bridge-integration-stub/hip/voa/v1/job/councilTaxProposal?listEntryId=D734D9E4-C62E-4E8A-B9E4-21C927933404&listType=CVW",
+  "_id": "/bridge-integration-stub/hip/voa/v1/job/councilTaxProposal?listEntryId=945DEF8D-1FA7-40D8-9CE9-4C363815C384&listType=CVW",
   "method": "GET",
   "status": 200,
   "response": {
@@ -10,7 +10,7 @@
       "name": "LOCAL_TAXATION_DOMAIN_JOB",
       "label": "Enquiry About Altering A Local Taxation List",
       "description": "Job for making enquiries about alterations to local taxation lists.",
-      "origination": "20261214T124728Z",
+      "origination": "20261221T115458Z",
       "termination": null,
       "category": {
         "code": "LTX-DOM-JOB",
@@ -71,12 +71,12 @@
       "compartments": {
         "properties": [
           {
-            "id": 1663,
-            "idx": "1.1663.1",
+            "id": 1664,
+            "idx": "1.1664.1",
             "name": "LOCAL_TAXATION_DOMAIN_PROPERTY",
             "label": "1, THE HAYES, CARDIFF, CF10 1BN",
             "description": null,
-            "origination": "20261125T142159Z",
+            "origination": "20261125T151941Z",
             "termination": null,
             "category": {
               "code": "LTX-DOM-PRP",
@@ -95,7 +95,7 @@
                 {
                   "system": "HMRC-VO_VOS-CTX",
                   "location": "hmrc/vos/ctx/properties",
-                  "value": "229e3153-6215-5e64-6091-88f2b390f228"
+                  "value": "6a8a396f-bb4a-d1ff-a67b-f74c6e461f7c"
                 }
               ],
               "foreign_names": [
@@ -113,7 +113,7 @@
                 }
               ],
               "address": {
-                "full": "162, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN",
+                "full": "164, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN",
                 "first_line": "1",
                 "postcode": "CF10 1BN",
                 "known_as": null
@@ -192,8 +192,8 @@
                     {
                       "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":1}"
                     }
                   ],
@@ -236,12 +236,12 @@
                   "compartments": {},
                   "items": [
                     {
-                      "id": 3316,
-                      "idx": "1.3316.1",
-                      "name": "List Entry 2",
-                      "label": "Rating List Entry 2",
+                      "id": 3317,
+                      "idx": "1.3317.1",
+                      "name": "List Entry 1",
+                      "label": "Rating List Entry 1",
                       "description": "Seeded test rating list entry",
-                      "origination": "20261125T142159Z",
+                      "origination": "20261125T151941Z",
                       "termination": null,
                       "category": {
                         "code": "LTX-DOM-LEN",
@@ -260,26 +260,26 @@
                           {
                             "system": "HMRC-VO_VOS-CTX",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "D734D9E4-C62E-4E8A-B9E4-21C927933404"
+                            "value": "945DEF8D-1FA7-40D8-9CE9-4C363815C384"
                           },
                           {
                             "system": "National_Address_Gazetteer",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "77637D5A-5606-4254-89B9-DC39BD1068F8"
+                            "value": "31A4AA4D-BD41-4CFF-A527-95A195254531"
                           }
                         ],
                         "foreign_names": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
-                            "value": "658527B5-5BF4-444E-B973-F6FEB0D09D1A"
+                            "value": "70EEB93D-9B5D-40F0-8152-91C0FE5D6A01"
                           }
                         ],
                         "foreign_labels": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
-                            "value": "E8F1EEDD-BB18-472E-A35F-E67B95633B9B"
+                            "value": "B40BAC4A-611A-438E-BC8D-161F6020E940"
                           }
                         ],
                         "designated_person": {
@@ -288,8 +288,8 @@
                           "company_number": null
                         },
                         "property": {
-                          "local_id": 1663,
-                          "source_id": "229e3153-6215-5e64-6091-88f2b390f228"
+                          "local_id": 1664,
+                          "source_id": "6a8a396f-bb4a-d1ff-a67b-f74c6e461f7c"
                         },
                         "use": {
                           "description": "Purely domestic use properties only",
@@ -297,7 +297,7 @@
                           "part_exempt_ind": "N"
                         },
                         "valuation": {
-                          "value": "E",
+                          "value": "F",
                           "method": {
                             "code": "V07000032",
                             "label": "Test Valuation Method"
@@ -306,15 +306,15 @@
                           "valuations": []
                         },
                         "period": {
-                          "effective_from_date": "20110624T000000Z",
+                          "effective_from_date": "20110511T000000Z",
                           "effective_to_date": null
                         },
                         "administration": {
-                          "alteration_date": "20261125T142159Z",
+                          "alteration_date": "20261125T151941Z",
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
-                          "judicially_ordered_by": "C",
-                          "transitionally_certified": "Y"
+                          "judicially_ordered_by": "V",
+                          "transitionally_certified": "N"
                         },
                         "workflow": {
                           "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -324,9 +324,9 @@
                         {
                           "mime_type": "image/jpeg",
                           "label": "ListEntry Blob",
-                          "is_pointer": false,
-                          "pointer": "",
-                          "data": "{\"listEntryId\":3316}"
+                          "is_pointer": true,
+                          "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
+                          "data": "{\"listEntryId\":3317}"
                         }
                       ],
                       "metadata": {
@@ -376,8 +376,8 @@
               {
                 "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                 "data": "Property note 1"
               }
             ],
@@ -665,12 +665,12 @@
         ],
         "products": [
           {
-            "id": 1663,
+            "id": 1664,
             "idx": "1.4.1",
             "name": "LOCAL_TAXATION_DOMAIN_PROPERTY",
             "label": "1, THE HAYES, CARDIFF, CF10 1BN",
             "description": null,
-            "origination": "20261125T142159Z",
+            "origination": "20261125T151941Z",
             "termination": null,
             "category": {
               "code": "LTX-DOM-PRP",
@@ -689,7 +689,7 @@
                 {
                   "system": "HMRC-VO_VOS-CTX",
                   "location": "hmrc/vos/ctx/properties",
-                  "value": "229e3153-6215-5e64-6091-88f2b390f228"
+                  "value": "6a8a396f-bb4a-d1ff-a67b-f74c6e461f7c"
                 }
               ],
               "foreign_names": [
@@ -707,7 +707,7 @@
                 }
               ],
               "address": {
-                "full": "162, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN",
+                "full": "164, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN",
                 "first_line": "1",
                 "postcode": "CF10 1BN",
                 "known_as": null
@@ -786,8 +786,8 @@
                     {
                       "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":1}"
                     }
                   ],
@@ -830,12 +830,12 @@
                   "compartments": {},
                   "items": [
                     {
-                      "id": 3316,
+                      "id": 3317,
                       "idx": "1.4.1.1.1",
-                      "name": "List Entry 2",
-                      "label": "Rating List Entry 2",
+                      "name": "List Entry 1",
+                      "label": "Rating List Entry 1",
                       "description": "Seeded test rating list entry",
-                      "origination": "20261125T142159Z",
+                      "origination": "20261125T151941Z",
                       "termination": null,
                       "category": {
                         "code": "LTX-DOM-LEN",
@@ -854,26 +854,26 @@
                           {
                             "system": "HMRC-VO_VOS-CTX",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "D734D9E4-C62E-4E8A-B9E4-21C927933404"
+                            "value": "945DEF8D-1FA7-40D8-9CE9-4C363815C384"
                           },
                           {
                             "system": "National_Address_Gazetteer",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "77637D5A-5606-4254-89B9-DC39BD1068F8"
+                            "value": "31A4AA4D-BD41-4CFF-A527-95A195254531"
                           }
                         ],
                         "foreign_names": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
-                            "value": "658527B5-5BF4-444E-B973-F6FEB0D09D1A"
+                            "value": "70EEB93D-9B5D-40F0-8152-91C0FE5D6A01"
                           }
                         ],
                         "foreign_labels": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
-                            "value": "E8F1EEDD-BB18-472E-A35F-E67B95633B9B"
+                            "value": "B40BAC4A-611A-438E-BC8D-161F6020E940"
                           }
                         ],
                         "designated_person": {
@@ -882,8 +882,8 @@
                           "company_number": null
                         },
                         "property": {
-                          "local_id": 1663,
-                          "source_id": "229e3153-6215-5e64-6091-88f2b390f228"
+                          "local_id": 1664,
+                          "source_id": "6a8a396f-bb4a-d1ff-a67b-f74c6e461f7c"
                         },
                         "use": {
                           "description": "Purely domestic use properties only",
@@ -891,7 +891,7 @@
                           "part_exempt_ind": "N"
                         },
                         "valuation": {
-                          "value": "E",
+                          "value": "F",
                           "method": {
                             "code": "V07000032",
                             "label": "Test Valuation Method"
@@ -900,15 +900,15 @@
                           "valuations": []
                         },
                         "period": {
-                          "effective_from_date": "20110624T000000Z",
+                          "effective_from_date": "20110511T000000Z",
                           "effective_to_date": null
                         },
                         "administration": {
-                          "alteration_date": "20261125T142159Z",
+                          "alteration_date": "20261125T151941Z",
                           "alteration_seq_no": null,
                           "entry_seq_no": null,
-                          "judicially_ordered_by": "C",
-                          "transitionally_certified": "Y"
+                          "judicially_ordered_by": "V",
+                          "transitionally_certified": "N"
                         },
                         "workflow": {
                           "creating_job_id": "R5R875-B52D043-F767863-66ZZZ"
@@ -918,9 +918,9 @@
                         {
                           "mime_type": "image/jpeg",
                           "label": "ListEntry Blob",
-                          "is_pointer": false,
-                          "pointer": "",
-                          "data": "{\"listEntryId\":3316}"
+                          "is_pointer": true,
+                          "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
+                          "data": "{\"listEntryId\":3317}"
                         }
                       ],
                       "metadata": {
@@ -970,8 +970,8 @@
               {
                 "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                 "data": "Property note 1"
               }
             ],
