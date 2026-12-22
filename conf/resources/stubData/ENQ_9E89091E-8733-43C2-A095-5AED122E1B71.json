@@ -1,5 +1,5 @@
 {
-  "_id": "/bridge-integration-stub/hip/voa/v1/job/councilTaxProposal?listEntryId=945DEF8D-1FA7-40D8-9CE9-4C363815C384&listType=CVW",
+  "_id": "/bridge-integration-stub/hip/voa/v1/job/councilTaxProposal?listEntryId=9E89091E-8733-43C2-A095-5AED122E1B71&listType=CVW",
   "method": "GET",
   "status": 200,
   "response": {
@@ -10,7 +10,7 @@
       "name": "LOCAL_TAXATION_DOMAIN_JOB",
       "label": "Enquiry About Altering A Local Taxation List",
       "description": "Job for making enquiries about alterations to local taxation lists.",
-      "origination": "20261214T125018Z",
+      "origination": "20261221T115728Z",
       "termination": null,
       "category": {
         "code": "LTX-DOM-JOB",
@@ -71,8 +71,8 @@
       "compartments": {
         "properties": [
           {
-            "id": 1664,
-            "idx": "1.1664.1",
+            "id": 1665,
+            "idx": "1.1665.1",
             "name": "LOCAL_TAXATION_DOMAIN_PROPERTY",
             "label": "1, THE HAYES, CARDIFF, CF10 1BN",
             "description": null,
@@ -95,7 +95,7 @@
                 {
                   "system": "HMRC-VO_VOS-CTX",
                   "location": "hmrc/vos/ctx/properties",
-                  "value": "6a8a396f-bb4a-d1ff-a67b-f74c6e461f7c"
+                  "value": "6b199065-ded2-4eb2-8e13-fde2346cd5dd"
                 }
               ],
               "foreign_names": [
@@ -113,7 +113,7 @@
                 }
               ],
               "address": {
-                "full": "164, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN",
+                "full": "187, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN",
                 "first_line": "1",
                 "postcode": "CF10 1BN",
                 "known_as": null
@@ -192,8 +192,8 @@
                     {
                       "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":1}"
                     }
                   ],
@@ -236,8 +236,8 @@
                   "compartments": {},
                   "items": [
                     {
-                      "id": 3317,
-                      "idx": "1.3317.1",
+                      "id": 3318,
+                      "idx": "1.3318.1",
                       "name": "List Entry 1",
                       "label": "Rating List Entry 1",
                       "description": "Seeded test rating list entry",
@@ -260,26 +260,26 @@
                           {
                             "system": "HMRC-VO_VOS-CTX",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "945DEF8D-1FA7-40D8-9CE9-4C363815C384"
+                            "value": "9E89091E-8733-43C2-A095-5AED122E1B71"
                           },
                           {
                             "system": "National_Address_Gazetteer",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "31A4AA4D-BD41-4CFF-A527-95A195254531"
+                            "value": "6781F44A-59B0-4033-9D90-B473B336275A"
                           }
                         ],
                         "foreign_names": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
-                            "value": "70EEB93D-9B5D-40F0-8152-91C0FE5D6A01"
+                            "value": "46CDDF68-716F-4566-98B7-539C15795553"
                           }
                         ],
                         "foreign_labels": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
-                            "value": "B40BAC4A-611A-438E-BC8D-161F6020E940"
+                            "value": "DF60B3DF-F291-4E53-84B6-73C9813F4AF8"
                           }
                         ],
                         "designated_person": {
@@ -288,8 +288,8 @@
                           "company_number": null
                         },
                         "property": {
-                          "local_id": 1664,
-                          "source_id": "6a8a396f-bb4a-d1ff-a67b-f74c6e461f7c"
+                          "local_id": 1665,
+                          "source_id": "6b199065-ded2-4eb2-8e13-fde2346cd5dd"
                         },
                         "use": {
                           "description": "Purely domestic use properties only",
@@ -306,7 +306,7 @@
                           "valuations": []
                         },
                         "period": {
-                          "effective_from_date": "20110511T000000Z",
+                          "effective_from_date": "20110301T000000Z",
                           "effective_to_date": null
                         },
                         "administration": {
@@ -324,9 +324,9 @@
                         {
                           "mime_type": "image/jpeg",
                           "label": "ListEntry Blob",
-                          "is_pointer": false,
-                          "pointer": "",
-                          "data": "{\"listEntryId\":3317}"
+                          "is_pointer": true,
+                          "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
+                          "data": "{\"listEntryId\":3318}"
                         }
                       ],
                       "metadata": {
@@ -376,8 +376,8 @@
               {
                 "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                 "data": "Property note 1"
               }
             ],
@@ -435,12 +435,12 @@
               "meaning": "Local Taxation Domain PERSON"
             },
             "type": {
-              "code": "",
-              "meaning": ""
+              "code": "NAT",
+              "meaning": "An actual human being"
             },
             "class": {
-              "code": "",
-              "meaning": ""
+              "code": "UNH",
+              "meaning": "A person having an unhindered right of abode within the UK"
             },
             "data": {
               "foreign_ids": [],
@@ -518,8 +518,8 @@
                   "meaning": "The persona of a person that is, or will become, liable to pay an LGFA tax to a collection authority"
                 },
                 "class": {
-                  "code": "",
-                  "meaning": ""
+                  "code": "CTP",
+                  "meaning": "The manifestation of a person who is or potentially will become liable to pay council tax in respect of dwellings situated in England and Wales"
                 },
                 "data": {
                   "foreign_ids": [],
@@ -665,7 +665,7 @@
         ],
         "products": [
           {
-            "id": 1664,
+            "id": 1665,
             "idx": "1.4.1",
             "name": "LOCAL_TAXATION_DOMAIN_PROPERTY",
             "label": "1, THE HAYES, CARDIFF, CF10 1BN",
@@ -689,7 +689,7 @@
                 {
                   "system": "HMRC-VO_VOS-CTX",
                   "location": "hmrc/vos/ctx/properties",
-                  "value": "6a8a396f-bb4a-d1ff-a67b-f74c6e461f7c"
+                  "value": "6b199065-ded2-4eb2-8e13-fde2346cd5dd"
                 }
               ],
               "foreign_names": [
@@ -707,7 +707,7 @@
                 }
               ],
               "address": {
-                "full": "164, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN",
+                "full": "187, THE HAYES APARTMENTS, THE HAYES, CARDIFF, CF10 1BN",
                 "first_line": "1",
                 "postcode": "CF10 1BN",
                 "known_as": null
@@ -786,8 +786,8 @@
                     {
                       "mime_type": "image/jpeg",
                       "label": "List Blob",
-                      "is_pointer": false,
-                      "pointer": "",
+                      "is_pointer": true,
+                      "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                       "data": "{\"listId\":1}"
                     }
                   ],
@@ -830,7 +830,7 @@
                   "compartments": {},
                   "items": [
                     {
-                      "id": 3317,
+                      "id": 3318,
                       "idx": "1.4.1.1.1",
                       "name": "List Entry 1",
                       "label": "Rating List Entry 1",
@@ -854,26 +854,26 @@
                           {
                             "system": "HMRC-VO_VOS-CTX",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "945DEF8D-1FA7-40D8-9CE9-4C363815C384"
+                            "value": "9E89091E-8733-43C2-A095-5AED122E1B71"
                           },
                           {
                             "system": "National_Address_Gazetteer",
                             "location": "hmrc/vos/ctx/valuation_list_entries",
-                            "value": "31A4AA4D-BD41-4CFF-A527-95A195254531"
+                            "value": "6781F44A-59B0-4033-9D90-B473B336275A"
                           }
                         ],
                         "foreign_names": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.label",
-                            "value": "70EEB93D-9B5D-40F0-8152-91C0FE5D6A01"
+                            "value": "46CDDF68-716F-4566-98B7-539C15795553"
                           }
                         ],
                         "foreign_labels": [
                           {
                             "system": "Government_Gateway",
                             "location": "rating_list_entry.name",
-                            "value": "B40BAC4A-611A-438E-BC8D-161F6020E940"
+                            "value": "DF60B3DF-F291-4E53-84B6-73C9813F4AF8"
                           }
                         ],
                         "designated_person": {
@@ -882,8 +882,8 @@
                           "company_number": null
                         },
                         "property": {
-                          "local_id": 1664,
-                          "source_id": "6a8a396f-bb4a-d1ff-a67b-f74c6e461f7c"
+                          "local_id": 1665,
+                          "source_id": "6b199065-ded2-4eb2-8e13-fde2346cd5dd"
                         },
                         "use": {
                           "description": "Purely domestic use properties only",
@@ -900,7 +900,7 @@
                           "valuations": []
                         },
                         "period": {
-                          "effective_from_date": "20110511T000000Z",
+                          "effective_from_date": "20110301T000000Z",
                           "effective_to_date": null
                         },
                         "administration": {
@@ -918,9 +918,9 @@
                         {
                           "mime_type": "image/jpeg",
                           "label": "ListEntry Blob",
-                          "is_pointer": false,
-                          "pointer": "",
-                          "data": "{\"listEntryId\":3317}"
+                          "is_pointer": true,
+                          "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
+                          "data": "{\"listEntryId\":3318}"
                         }
                       ],
                       "metadata": {
@@ -970,8 +970,8 @@
               {
                 "mime_type": "image/jpeg",
                 "label": "Notes",
-                "is_pointer": false,
-                "pointer": "",
+                "is_pointer": true,
+                "pointer": "https://bstiazstdevfileupload.blob.core.windows.net/bridgefiles/HVCTS.pdf",
                 "data": "Property note 1"
               }
             ],
@@ -1027,12 +1027,12 @@
               "meaning": "Local Taxation Domain PERSON"
             },
             "type": {
-              "code": "",
-              "meaning": ""
+              "code": "NAT",
+              "meaning": "An actual human being"
             },
             "class": {
-              "code": "",
-              "meaning": ""
+              "code": "UNH",
+              "meaning": "A person having an unhindered right of abode within the UK"
             },
             "data": {
               "foreign_ids": [],
@@ -1110,8 +1110,8 @@
                   "meaning": "The persona of a person that is, or will become, liable to pay an LGFA tax to a collection authority"
                 },
                 "class": {
-                  "code": "",
-                  "meaning": ""
+                  "code": "CTP",
+                  "meaning": "The manifestation of a person who is or potentially will become liable to pay council tax in respect of dwellings situated in England and Wales"
                 },
                 "data": {
                   "foreign_ids": [],
@@ -1201,8 +1201,8 @@
               "meaning": "A record relating to a unit of property that hosts the values required by a collection authority to calculate and determine a persons liability for a local taxation charge"
             },
             "class": {
-              "code": "",
-              "meaning": ""
+              "code": "CRW",
+              "meaning": "Council tax residents charge for dwellings in Wales"
             },
             "data": {
               "foreign_ids": [],
@@ -1303,8 +1303,8 @@
               "meaning": "A record relating to a unit of property that hosts the values required by a collection authority to calculate and determine a persons liability for a local taxation charge"
             },
             "class": {
-              "code": "",
-              "meaning": ""
+              "code": "CRW",
+              "meaning": "Council tax residents charge for dwellings in Wales"
             },
             "data": {
               "foreign_ids": [],
